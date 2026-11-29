@@ -4220,8 +4220,11 @@
     "publish_at": "2026-11-29T15:00:00Z",
     "story": "media/ks-2026-11-29-kootenay-sings-story.jpg",
     "caption": "Kootenay Sings Christmas, tonight in Cranbrook #kootenayslate",
-    "status": "pending",
-    "fb_skipped": "an instagram story; nothing goes to facebook"
+    "status": "published",
+    "fb_skipped": "an instagram story; nothing goes to facebook",
+    "media_id": "18145471198618206",
+    "published_at": "2026-11-29T15:01:14.567Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-11-30-nutcracker",
@@ -4545,9 +4548,14 @@
     "id": "2026-11-29-commercial-lantern",
     "publish_at": "2026-11-29T15:00:00Z",
     "caption": "Lake season, the first chair, the patio opening: a Kootenay business runs on its seasons, and people need to know when yours starts.\n\nThe Lantern is short videos for your business, made for Instagram, Facebook and ads, with no shoot day. A motion video is built from your own website, photos, logo and words. An announcement film covers something with a date, like opening day or a new product.\n\nA motion video or an announcement film is $500. A story film is $750, and a four-episode season series is $2,400. Plus GST.\n\nkootenaymade.ca/services/short-videos\n\n#Kootenays #KootenayBusiness #ShortVideo #SmallBusinessMarketing #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "video": "media/commercial-lantern-20261129.mp4",
-    "cover": "media/commercial-lantern-20261129-cover.jpg"
+    "cover": "media/commercial-lantern-20261129-cover.jpg",
+    "media_id": "18090145577704938",
+    "published_at": "2026-11-29T15:01:58.248Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1934083117965943",
+    "fb_posted_at": "2026-11-29T15:02:05.826Z"
   },
   {
     "id": "2026-11-30-special-referral",
@@ -4778,8 +4786,11 @@
       "media/kh-2026-11-29-why-i-built-it-05.jpg"
     ],
     "caption": "My wife and I moved to Castlegar in 2023, after ten years in the big city. We fell for it fast. The mountains, the lake, and people who wave.\n\nI build websites. When I looked at how people find volunteer work here, the roles were scattered across hundreds of websites, one group and one town at a time. People want to help. They just can't find where.\n\nThen Nelson at its Best came to me with an idea: put them all in one place. So I built Kootenay Helpers.\n\nIt's free, and every role sends you straight back to the group that needs you. If your group needs Helpers, I'd love to have you on it.\n\n#castlegar #kootenays #volunteer #smalltown #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18476029636187282",
+    "published_at": "2026-11-29T15:03:01.246Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-11-30-after-you-post",
