@@ -4232,8 +4232,11 @@
     "publish_at": "2026-11-30T17:00:00Z",
     "image": "media/ks-2026-11-30-nutcracker.jpg",
     "caption": "The Nutcracker comes to the Key City Theatre in Cranbrook next weekend.\n\nThere are two shows. Saturday, December 5 is at 6:30 pm, and Sunday, December 6 is a 3 pm matinee. Tickets are $15 to $30, and that includes the fee.\n\nThe Sunday show is an easy outing with the kids. If you've never seen it live, this could be the year it turns into a family tradition.\n\nWho are you taking? Tag them.\n\n#kootenayslate #kootenays #cranbrook #thenutcracker #kootrocks",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18061753214595209",
+    "published_at": "2026-11-30T17:02:41.265Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-01-on-stage",
@@ -4909,8 +4912,11 @@
     "publish_at": "2026-11-30T17:00:00Z",
     "image": "media/kl-2026-11-30-window.jpg",
     "caption": "Each day, one Kootenay business gets the window on the front page of The Kootenay List.\n\nAfter its day, the business keeps a storefront on Main Street, the page for every business that has had a turn.\n\nGetting your day is free. Claim your listing and send your own words with a logo or a photo. The days go in the order people claimed.\n\nClaim yours at kootenaylist.ca/claim\n\n#kootenaylist #kootenays #kootrocks #smallbusinessbc #localbusiness",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18019484351952810",
+    "published_at": "2026-11-30T17:02:50.426Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-01-town",
