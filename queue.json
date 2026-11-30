@@ -4643,9 +4643,12 @@
     "account": "lapphund",
     "publish_at": "2026-11-30T16:00:00Z",
     "caption": "Last day! ⏰\n\nOur Black Friday sale ends tonight. Blankets are 15% off and almost everything else is 10% off until midnight Pacific time. It comes off in your cart.\n\nShop at lapphunddesigns.com 🐾\n.\n.\n#finnishlapphund #lapphund #blackfriday #lappylove #doggifts",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
-    "image": "images/ld-20261130-bf-last-day.jpg"
+    "image": "images/ld-20261130-bf-last-day.jpg",
+    "media_id": "18113467832349027",
+    "published_at": "2026-11-30T16:01:15.034Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "kh-2026-11-22-launch-reel",
