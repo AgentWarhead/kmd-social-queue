@@ -4561,8 +4561,13 @@
     "id": "2026-11-30-special-referral",
     "publish_at": "2026-11-30T15:00:00Z",
     "caption": "Know a business that needs a website? Send them my way.\n\nIf they sign a project with me, I send you $200 by e-transfer. It pays out when their first payment clears, or at their second payment if they choose Own It Monthly. Anyone can refer, every time, with no limit.\n\nYou do not need to be a client. A friend with a shop, the contractor who built your deck, the café down the street: if they need a website, a store or an app, the referral counts.\n\nkootenaymade.ca\n\n#Kootenays #KootenayBusiness #ReferANeighbour #ShopLocal #KootenayMade",
-    "status": "pending",
-    "image": "images/special-referral-20261130-01.jpg"
+    "status": "published",
+    "image": "images/special-referral-20261130-01.jpg",
+    "media_id": "18148350889606913",
+    "published_at": "2026-11-30T15:01:11.984Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122136102398844963",
+    "fb_posted_at": "2026-11-30T15:01:17.863Z"
   },
   {
     "id": "2026-12-01-pkg-survey",
@@ -4808,8 +4813,11 @@
       "media/kh-2026-11-30-after-you-post-06.jpg"
     ],
     "caption": "You posted a role on Kootenay Helpers. Here's what happens next.\n\nI read it myself, and I reply by email within 24 hours.\nOnce it's approved, it goes up with the next morning's update.\nYou get your own edit link, so you can fix a time or close the role yourself. No password.\nEvery 90 days or so, one email asks if it's still right. One button answers it.\n\nPosting takes about five minutes, and I take it from there.\n\nSave this for the next time your group needs a hand.\n\n#kootenays #nonprofit #volunteers #communitygroups #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18152369416482910",
+    "published_at": "2026-11-30T15:02:00.198Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-01-quilt-reel",
