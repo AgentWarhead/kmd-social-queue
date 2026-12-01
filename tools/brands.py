@@ -69,7 +69,10 @@ BRANDS = {
         'posts_per_day': {0: 1, 1: 1, 2: 1, 3: 1, 4: 1, 5: 0, 6: 0},
         # Named days that differ from the lock, each with the reason. Brett, 2026-10-13: Monday Oct 12 was
         # Thanksgiving and its Soul Journey for Women post never went out, so it runs on Oct 14 beside the reel.
-        'day_overrides': {'2026-10-14': 2},
+        'day_overrides': {'2026-10-14': 2,
+                          # Brett, 2026-11-30: the Nov 30 holiday-prices post could not be approved in time, so it runs
+                          # Dec 1 in the early afternoon beside the GivingTuesday post; Christmas Day has no post.
+                          '2026-11-30': 0, '2026-12-01': 2, '2026-12-25': 0},
     },
     'slate': {
         # The Kootenay Slate (Brett, 2026-10-13): the events sister to the List. Page and Instagram owned by

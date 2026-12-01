@@ -17,7 +17,7 @@ STORIES = os.path.join(SOC, "2026-10-Brett-only", "stories")
 
 week = int(sys.argv[sys.argv.index("--week") + 1])
 month = sys.argv[sys.argv.index("--month") + 1] if "--month" in sys.argv else "2026-10"  # --month 2026-11 reads November
-builder = {"2026-10": "build-review.py", "2026-11": "build-review-nov.py"}[month]
+builder = {"2026-10": "build-review.py", "2026-11": "build-review-nov.py", "2026-12": "build-review-dec.py"}[month]
 src = io.open(os.path.join(SOC, builder), encoding="utf-8").read()
 ns = {"__file__": os.path.join(SOC, builder), "__name__": "br"}
 exec(compile(src[:src.index("def assemble(")], builder, "exec"), ns)
@@ -30,6 +30,9 @@ os.makedirs(os.path.join(ROOT, "media"), exist_ok=True)
 for p in parse(week):
     mon, day = p["date"].split()
     date = "%d-%02d-%02d" % (YEAR, MONTHS[mon], int(day))
+    ig_time, fb_time = IG_TIME, FB_TIME
+    if date == "2026-11-30":   # Brett, 2026-11-30: the Nov 30 sale post runs Dec 1, in the early afternoon after the morning post
+        date, ig_time, fb_time = "2026-12-01", "19:30", "20:00"
     kind, name, _ = MEDIA[p["date"]]
     slug = re.sub(r"[^a-z0-9]+", "-", p["head"].split(" · ")[1].lower()).strip("-")
     pid = "gsuw-%s-%s" % (date, slug)
@@ -42,9 +45,9 @@ for p in parse(week):
         files = [os.path.join(ROOT, r) if "--write" in sys.argv else s for s, r in zip(srcs, rels)]
         igcap = p["ig"] + "\n\n" + p["ig_tags"]
         fbcap = (p["fb"] if p["fb"] is not None else p["ig"]) + ("\n\n" + p["fb_tags"] if p["fb_tags"] else "")
-        entries.append({"id": pid, "account": "gsuw", "publish_at": "%sT%s:00Z" % (date, IG_TIME), "caption": igcap, "status": "pending",
+        entries.append({"id": pid, "account": "gsuw", "publish_at": "%sT%s:00Z" % (date, ig_time), "caption": igcap, "status": "pending",
                         "fb_skipped": "scheduled natively on the Global Symphony for a United World page", "images": rels})
-        plan.append({"when": "%sT%s:00Z" % (date, FB_TIME), "file": files[0], "files": files, "message": fbcap})
+        plan.append({"when": "%sT%s:00Z" % (date, fb_time), "file": files[0], "files": files, "message": fbcap})
         print("%-52s %s  ig tags %d  fb tags %d  carousel of %d" % (pid, entries[-1]["publish_at"], len(re.findall(r"#\w+", igcap)),
                                                                    len(re.findall(r"#\w+", fbcap)), len(rels)))
         continue
@@ -63,11 +66,11 @@ for p in parse(week):
             shutil.copy(srcfile, os.path.join(ROOT, rel))
     igcap = p["ig"] + "\n\n" + p["ig_tags"]
     fbcap = (p["fb"] if p["fb"] is not None else p["ig"]) + ("\n\n" + p["fb_tags"] if p["fb_tags"] else "")
-    e = {"id": pid, "account": "gsuw", "publish_at": "%sT%s:00Z" % (date, IG_TIME), "caption": igcap, "status": "pending",
+    e = {"id": pid, "account": "gsuw", "publish_at": "%sT%s:00Z" % (date, ig_time), "caption": igcap, "status": "pending",
          "fb_skipped": "scheduled natively on the Global Symphony for a United World page"}
     e["video" if kind == "video" else "image"] = rel
     entries.append(e)
-    plan.append({"when": "%sT%s:00Z" % (date, FB_TIME), "file": os.path.join(ROOT, rel) if "--write" in sys.argv else srcfile,
+    plan.append({"when": "%sT%s:00Z" % (date, fb_time), "file": os.path.join(ROOT, rel) if "--write" in sys.argv else srcfile,
                  "message": fbcap})
     print("%-52s %s  ig tags %d  fb tags %d  %s" % (pid, e["publish_at"], len(re.findall(r"#\w+", igcap)),
                                                    len(re.findall(r"#\w+", fbcap)), kind))
