@@ -4003,7 +4003,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-01T16:00:00Z",
     "caption": "One Lappy, one winter scene.\n\nA tricolour Lappy at sunrise on the fell, wolf sable in the birches, cream under the northern lights, brown and tan by the cabin, solid brown by the toboggan hill, sable at the sauna, domino with the reindeer and black at the blue hour. Each one is a sherpa blanket. Which scene would you curl up in?\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #LapphundLove #suomenlapinkoira #SherpaBlanket #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261201-coat-01.jpg",
@@ -4016,7 +4016,10 @@
       "images/ld-20261201-coat-08.jpg",
       "images/ld-20261201-coat-09.jpg",
       "images/ld-20261201-coat-10.jpg"
-    ]
+    ],
+    "media_id": "18035740043910010",
+    "published_at": "2026-12-01T16:02:08.401Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ks-2026-11-18-markets",
