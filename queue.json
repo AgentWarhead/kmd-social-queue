@@ -4576,14 +4576,19 @@
     "id": "2026-12-01-pkg-survey",
     "publish_at": "2026-12-01T15:00:00Z",
     "caption": "Monthly charges are easy to lose track of when every one renews on its own.\n\nThe Survey is one hour on how your business actually runs. Then you get a written summary under five headings: what to cancel, what you already own, what to buy from someone else, what to build and what to leave alone. It starts from how you work today, and it installs nothing.\n\n$500, or $300 if I built your website. Plus GST.\n\nkootenaymade.ca/services/the-survey\n\n#Kootenays #KootenayBusiness #SmallBusinessTips #BusinessSystems #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "images": [
       "images/pkg-survey-20261201-01.jpg",
       "images/pkg-survey-20261201-02.jpg",
       "images/pkg-survey-20261201-03.jpg",
       "images/pkg-survey-20261201-04.jpg",
       "images/pkg-survey-20261201-05.jpg"
-    ]
+    ],
+    "media_id": "17965103490253770",
+    "published_at": "2026-12-01T15:02:29.599Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122136213188844963",
+    "fb_posted_at": "2026-12-01T15:02:44.967Z"
   },
   {
     "id": "2026-12-02-motion-prices",
@@ -4832,8 +4837,11 @@
     "video": "media/kh-2026-12-01-quilt-reel.mp4",
     "cover": "media/kh-2026-12-01-quilt-reel-cover.jpg",
     "caption": "Every group on Kootenay Helpers gets a patch on the Kootenay Quilt.\n\nA lantern for the hospice. A steam engine for the history centre. A Dalmatian for one of the fire halls, because every hall should have its own.\n\nTap a patch and it takes you straight to that group and the Helpers they need.\n\nRun a group? Post a role free and yours joins the quilt.\n\nSee the whole quilt at kootenayhelpers.ca.\n\n#kootenays #quilt #smallgroups #volunteer #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18133166254692175",
+    "published_at": "2026-12-01T15:03:23.909Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-02-be-the-somebody",
