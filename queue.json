@@ -5102,9 +5102,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-01T15:30:00Z",
     "caption": "Today is GivingTuesday.\n\nOn an October afternoon, friends old and new filled our home, and Mountain Weather Band filled it with music. After the last song, no one hurried away.\n\nEvery gathering like this is free and open to everyone, and it stays that way because people choose to support it.\n\nIf you would like to help keep these evenings open to all, you can give once, or join the circle of monthly supporters.\n\nCome support the vision.\n\nYou'll find the way to give on gsuw.org.\n\n#GivingTuesday #SlocanValley #CommunityArts #Kootenays #LiveMusic",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-01-givingtuesday.jpg"
+    "image": "media/gsuw-2026-12-01-givingtuesday.jpg",
+    "media_id": "17945739120373992",
+    "published_at": "2026-12-01T15:31:31.281Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-02-why-we-live-here",
