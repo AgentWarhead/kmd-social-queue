@@ -5102,9 +5102,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-01T19:30:00Z",
     "caption": "Our holiday gift to you.\n\nUntil December 20, every print is 20% off, and both of our books are 15% off.\n\nIn Symphony for Unity, a work by Frantisek, the violin, the book and the river become one instrument.\n\nA print is a gift that carries a little light into someone's home for years to come.\n\nWhen a print or a book finds a home, it helps keep our gatherings free and open to everyone.\n\nThe prints and both books are on gsuw.org.\n\n#HolidayGifts #ArtEmbracingAwareness #CanadianArtist #SlocanValley #GiftsWithMeaning",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-01-our-holiday-gift.jpg"
+    "image": "media/gsuw-2026-12-01-our-holiday-gift.jpg",
+    "media_id": "17932861305180820",
+    "published_at": "2026-12-01T19:31:27.916Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-01-givingtuesday",
