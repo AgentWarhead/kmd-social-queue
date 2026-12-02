@@ -4,7 +4,7 @@
     py tools/schedule_facebook.py <plan.json> --account lapphund [--go]
 
 plan.json is a list of {"when": ISO UTC time, "file": local image path, "message": text}; a carousel
-adds "files": [paths] ("file" stays the first). Facebook
+adds "files": [paths] ("file" stays the first). "ai": true sets Meta's AI label on that post (kmd-social). Facebook
 schedules natively through the API, so these never touch the cron queue.
 
 Without --go it only checks. With --go it checks, schedules, then reads the Page back. It refuses to
@@ -65,6 +65,19 @@ if not GO:
     print('dry run; add --go to schedule')
     sys.exit(0)
 
+# The AI label (Meta, 2026-12-02). A plan item with "ai": true is realistic AI content (a viewer could take it
+# for a real photo, video or recording). Meta takes the label by editing the post after it exists, from Graph
+# API v27.0, and accepts it on a scheduled post (proven on Lapphund Designs, 2026-12-02). Meta does not let the
+# label be read back, so success here is Meta's "success": true; the live post shows "AI info".
+def label_ai(post_id):
+    import urllib.request, urllib.parse
+    req = urllib.request.Request('https://graph.facebook.com/v27.0/%s' % post_id, method='POST',
+                                 data=urllib.parse.urlencode({'is_ai_generated': 'true', 'access_token': tok}).encode())
+    ok = json.loads(urllib.request.urlopen(req).read().decode()).get('success') is True
+    print('    AI label %s on %s' % ('set' if ok else 'NOT set', post_id))
+    if not ok:
+        raise SystemExit('the AI label was refused on %s; the post is scheduled without it' % post_id)
+
 for i, p in enumerate(plan):
     when = int(datetime.fromisoformat(p['when'].replace('Z', '+00:00')).timestamp())
     data = open(p['file'], 'rb').read()
@@ -73,6 +86,8 @@ for i, p in enumerate(plan):
         r = meta_local.post_file('%s/videos' % brand['page_id'], tok, 'source', os.path.basename(p['file']), data,
                                  description=p['message'], published='false', scheduled_publish_time=str(when))
         print('scheduled %d/%d  %s  video %s' % (i + 1, len(plan), pacific_date(p['when']), r.get('id')))
+        if p.get('ai') is True:
+            label_ai(r.get('post_id') or r.get('id'))
         continue
     # an unpublished photo, then one scheduled feed post that attaches it. Meta's docs say temporary=true for
     # this; with only the Content task on a Page it is refused as "no permission to create an unpublished
@@ -87,6 +102,8 @@ for i, p in enumerate(plan):
     r = meta_local.post('%s/feed' % brand['page_id'], tok, message=p['message'], published='false',
                         scheduled_publish_time=str(when), **attached)
     print('scheduled %d/%d  %s  %s' % (i + 1, len(plan), pacific_date(p['when']), r['id']))
+    if p.get('ai') is True:
+        label_ai(r['id'])
 
 after = meta_local.get('%s/scheduled_posts' % brand['page_id'], tok,
                        fields='id,message,scheduled_publish_time', limit=100).get('data', [])
