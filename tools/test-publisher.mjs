@@ -28,6 +28,12 @@ globalThis.fetch = async (url, opts) => {
   if (opts && opts.method === "POST" && u.includes("/media")) { const parts = u.split("?")[0].split("/"); console.log("IGACCOUNT " + parts[parts.length - 2]); if (!u.includes("/media_publish")) globalThis.lastIg = parts[parts.length - 2]; }
   if (opts && opts.method === "POST" && ["/photos", "/videos", "/feed"].some((s) => u.includes(s))) console.log("FBCALL " + u);
   if (opts && opts.method === "POST" && u.includes("/media") && !u.includes("/media_publish")) { const b = new URLSearchParams(String(opts.body)); const mt = b.get("media_type"); if (mt) console.log("MEDIATYPE " + mt); if (b.has("cover_url")) console.log("COVERURL " + b.get("cover_url")); }
+  if (opts && opts.method === "POST" && u.includes("/media") && !u.includes("/media_publish") && String(opts.body).includes("is_ai_generated=true")) console.log("AIFLAG " + (new URLSearchParams(String(opts.body)).get("media_type") || "IMAGE"));
+  if (opts && opts.method === "POST" && u.includes("/v27.0/")) {
+    console.log("FBAI " + u.split("/v27.0/")[1].split("?")[0]);
+    if (process.env.FB_AI_BOOM) return { json: async () => ({ error: { message: "simulated label failure" } }) };
+    return { json: async () => ({ success: true }) };
+  }
   if (opts && opts.method === "POST" && u.includes("/media_publish"))
     return { json: async () => ({ id: "MEDIA_" + ++n }) };
   if (opts && opts.method === "POST" && u.includes("/media")) {
@@ -131,6 +137,38 @@ const CASES = [
       const left = ["next_try", "alerted", "error"].filter((k) => k in r);
       return left.length === 0 || `stale fields survived: ${left.join(", ")}`;
     } },
+  // The AI label (2026-12-02). Only ai: true carries it, on Instagram's container and as a v27 edit on Facebook.
+  {
+    name: "an ai post carries the label on instagram and facebook",
+    queue: [{ id: "ai1", publish_at: hoursAgo(3), image: "x.jpg", caption: "ai #KootenayMade", status: "pending", ai: true }],
+    expect: 1, exit: 0,
+    check: (q, out) => (/AIFLAG IMAGE/.test(out) && /FBAI FB_/.test(out) && q[0].fb_ai_labeled === true)
+      ? true : `label missing: ${JSON.stringify(q[0])}`,
+  },
+  {
+    name: "a post without ai: true carries no label anywhere",
+    queue: [{ id: "ai0", publish_at: hoursAgo(3), image: "x.jpg", caption: "real #KootenayMade", status: "pending" }],
+    expect: 1, exit: 0,
+    check: (q, out) => (!/AIFLAG/.test(out) && !/FBAI/.test(out) && !("fb_ai_labeled" in q[0]))
+      ? true : "a label was applied to a post that is not AI",
+  },
+  {
+    name: "an ai carousel labels the carousel container only",
+    queue: [{ id: "ai2", publish_at: hoursAgo(3), images: ["x.jpg", "y.jpg", "z.jpg"], caption: "ai set #KootenayMade", status: "pending", ai: true }],
+    expect: 1, exit: 0,
+    check: (q, out) => {
+      const flags = out.match(/AIFLAG \w+/g) || [];
+      return (flags.length === 1 && flags[0] === "AIFLAG CAROUSEL") ? true : `expected one AIFLAG CAROUSEL, got ${JSON.stringify(flags)}`;
+    },
+  },
+  {
+    name: "a failed facebook label keeps the post and records the error",
+    env: { FB_AI_BOOM: "1" },
+    queue: [{ id: "ai3", publish_at: hoursAgo(3), image: "x.jpg", caption: "ai fb #KootenayMade", status: "pending", ai: true }],
+    expect: 1, exit: 0,
+    check: (q) => (/^FB_/.test(q[0].fb_post_id || "") && /simulated label failure/.test(q[0].fb_ai_error || "") && q[0].status === "published")
+      ? true : `post or error lost: ${JSON.stringify(q[0])}`,
+  },
   {
     name: "facebook goes out with instagram",
     queue: [{ id: "fb1", publish_at: hoursAgo(3), image: "x.jpg", caption: "c #KootenayMade", status: "pending" }],

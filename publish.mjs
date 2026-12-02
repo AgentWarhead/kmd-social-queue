@@ -184,6 +184,33 @@ async function fbPost(path, params) {
   return json;
 }
 
+// The AI label (Meta, 2026-12-02: realistic AI content posted without a label is cut from recommendations,
+// and a profile that keeps doing it loses recommendations on every post). A label does not cut reach; leaving
+// it off realistic AI does. So an entry carries ai: true only when a viewer could mistake it for a real photo,
+// video or recording (generated photoreal scenes, generated film). Designed cards, real captures and
+// illustration stay unlabelled, because a label on a real screenshot tells people real work is AI.
+// Instagram takes the label on the container at publish time, on every API version (changelog 2026-06-22;
+// on a carousel only the carousel container). Facebook takes it by editing the post after it exists, from
+// Graph API v27.0 (2026-11-04), so that one call goes to v27 whatever API says.
+const aiFlag = (entry) => (entry.ai === true ? { is_ai_generated: "true" } : {});
+const API_AI_EDIT = "https://graph.facebook.com/v27.0";
+async function labelFacebookAi(entry, postId) {
+  if (entry.ai !== true) return;
+  try {
+    const token = await pageToken();
+    const body = new URLSearchParams({ is_ai_generated: "true", access_token: token });
+    const res = await fetch(`${API_AI_EDIT}/${postId}`, { method: "POST", body });
+    const json = await res.json();
+    if (json.error) throw new Error(json.error.message);
+    entry.fb_ai_labeled = true;
+    delete entry.fb_ai_error;
+  } catch (e) {
+    // The post itself is live; a missing label is reported, never a reason to post again.
+    entry.fb_ai_error = String(e.message).slice(0, 300);
+    console.error(`facebook AI label FAILED ${entry.id}: ${entry.fb_ai_error}`);
+  }
+}
+
 // Video posts as a video, one image as a photo, and a set of images as a
 // single post with several photos attached, which is Facebook's shape for
 // what Instagram calls a carousel.
@@ -193,6 +220,7 @@ async function publishToFacebook(entry) {
       file_url: RAW + entry.video,
       description: entry.caption,
     });
+    await labelFacebookAi(entry, r.post_id || r.id);
     return r.id;
   }
   if (entry.images?.length) {
@@ -205,9 +233,11 @@ async function publishToFacebook(entry) {
       message: entry.caption,
       ...Object.fromEntries(ids.map((id, i) => [`attached_media[${i}]`, JSON.stringify({ media_fbid: id })])),
     });
+    await labelFacebookAi(entry, r.id);
     return r.id;
   }
   const r = await fbPost(`${FB_PAGE_ID}/photos`, { url: RAW + entry.image, caption: entry.caption });
+  await labelFacebookAi(entry, r.post_id || r.id);
   return r.id;
 }
 
@@ -274,6 +304,7 @@ async function publishImage(entry) {
   const c = await api(`${ig}/media`, {
     image_url: RAW + entry.image,
     caption: entry.caption,
+    ...aiFlag(entry),
   });
   await waitReady(c.id);
   const pub = await api(`${ig}/media_publish`, { creation_id: c.id });
@@ -295,6 +326,7 @@ async function publishCarousel(entry) {
     media_type: "CAROUSEL",
     children: children.join(","),
     caption: entry.caption,
+    ...aiFlag(entry),
   });
   await waitReady(carousel.id);
   const pub = await api(`${ig}/media_publish`, { creation_id: carousel.id });
@@ -429,7 +461,7 @@ if (newFailure) {
 // A story carries no caption; entry.caption is only the label the brand gate reads.
 async function publishStory(entry) {
   const ig = igOf(entry);
-  const c = await api(`${ig}/media`, { media_type: "STORIES", image_url: RAW + entry.story });
+  const c = await api(`${ig}/media`, { media_type: "STORIES", image_url: RAW + entry.story, ...aiFlag(entry) });
   await waitReady(c.id);
   const pub = await api(`${ig}/media_publish`, { creation_id: c.id });
   return pub.id;
@@ -446,6 +478,7 @@ async function publishReel(entry) {
     caption: entry.caption,
     share_to_feed: "true",
     ...(entry.cover ? { cover_url: RAW + entry.cover } : {}),
+    ...aiFlag(entry),
   });
   await waitReady(c.id, 100);
   const pub = await api(`${ig}/media_publish`, { creation_id: c.id });
