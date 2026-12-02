@@ -3817,9 +3817,12 @@
     "account": "lapphund",
     "publish_at": "2026-12-02T16:00:00Z",
     "caption": "Smiling because I did something.\n\nA tricolour Lappy grinning beside a toppled Christmas tree. Nobody saw anything. It's one of the sixty new Christmas tees.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #ChristmasTee #finsklapphund #FunnyDogShirt #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
-    "image": "images/ld-20261107-01.jpg"
+    "image": "images/ld-20261107-01.jpg",
+    "media_id": "18148881214592593",
+    "published_at": "2026-12-02T16:01:42.418Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-11-22-still",
