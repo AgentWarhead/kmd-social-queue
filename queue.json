@@ -4600,9 +4600,14 @@
     "id": "2026-12-02-motion-prices",
     "publish_at": "2026-12-02T15:00:00Z",
     "caption": "What does a website cost? On my site, you can see it before you ever call.\n\nEvery package shows its price, with what is included and how long it takes. The monthly plan sits beside the packages it covers, and the Kootenay neighbour price is one switch away.\n\nThe Trailhead, my first-website package, is $2,000, or $500 today and 12 payments of $142 ($2,204 total). Kootenay businesses get it for $1,500 until December 19. Plus GST.\n\nkootenaymade.ca/services/websites\n\n#Kootenays #KootenayBusiness #WebDesign #SmallBusinessWebsite #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "video": "media/motion-prices-20261202.mp4",
-    "cover": "media/motion-prices-20261202-cover.jpg"
+    "cover": "media/motion-prices-20261202-cover.jpg",
+    "media_id": "18114451934231035",
+    "published_at": "2026-12-02T15:01:54.719Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1200491799330258",
+    "fb_posted_at": "2026-12-02T15:02:00.331Z"
   },
   {
     "id": "ld-2026-11-21-colouring-box",
@@ -4855,8 +4860,11 @@
     "publish_at": "2026-12-02T15:00:00Z",
     "image": "media/kh-2026-12-02-be-the-somebody.jpg",
     "caption": "Somebody flips the pancakes at the hall breakfast. Somebody runs the clock at the rink. Somebody drives a hamper to a neighbour's door.\n\nEvery town in the Kootenays runs on people who show up.\n\nPlenty of roles need no experience, and you don't have to sign your life away. Some are a single morning.\n\nPick your town, find something that sounds like you, and be the somebody.\n\nkootenayhelpers.ca\n\n#kootenays #volunteer #bethesomebody #smalltown #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18122189059784728",
+    "published_at": "2026-12-02T15:02:09.702Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-03-know-a-group",
