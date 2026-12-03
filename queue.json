@@ -4999,8 +4999,11 @@
     "video": "media/kl-2026-12-03-search-reel.mp4",
     "cover": "media/kl-2026-12-03-search-reel-cover.jpg",
     "caption": "It's 8 pm and the tap won't shut off.\n\nYou don't want a plumber from an hour away. You want one in your town. On The Kootenay List you type what you need and where, like \"plumber castlegar\", and the plumbers in Castlegar come up with a number to call.\n\nIt works the same for an electrician in Nelson, a vet in Cranbrook or a tire shop in Trail.\n\nSearch your town at kootenaylist.ca/search\n\n#kootenaylist #kootenays #castlegar #kootrocks #shoplocal",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18148983331607489",
+    "published_at": "2026-12-03T17:02:31.961Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-04-map",
@@ -5055,8 +5058,11 @@
     "publish_at": "2026-12-03T17:00:00Z",
     "image": "media/ks-2026-12-03-cranbrook-tonight.jpg",
     "caption": "Tonight in Cranbrook, The Smelters and The Bonspiels play The York.\n\nThe show starts at 7:30 pm at The York Country Cabaret. Tickets are $15 to $20. Two bands on a Thursday night is a good way to break up the week.\n\nThis is how a show looks on the Slate now. Every event on the wall prints on its own kind of paper, and a gig gets a poster like this one, with the time, the room and the price right on it.\n\nWho are you bringing? Tag them.\n\n#kootenayslate #cranbrook #livemusic #kootrocks #thursdaynight",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18081481274721682",
+    "published_at": "2026-12-03T17:02:45.418Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-04-flip-reel",
