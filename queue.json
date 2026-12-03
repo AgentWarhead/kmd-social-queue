@@ -4452,8 +4452,13 @@
     "id": "2026-12-03-diff-owned",
     "publish_at": "2026-12-03T15:00:00Z",
     "caption": "When you pay for a website, you should own it.\n\nOn every site I build, the code, the design, the words and the files belong to you, and the domain is registered in your name from day one. There is no Squarespace or Wix style bill to keep the site alive.\n\nIf you ever want to move it, hand it to someone else or keep it exactly as it is, the choice is yours. On Own It Monthly, all of it becomes yours at the final payment.\n\nkootenaymade.ca\n\n#Kootenays #KootenayBusiness #OwnYourWebsite #SmallBusinessTips #KootenayMade",
-    "status": "pending",
-    "image": "images/diff-owned-20261121-01.jpg"
+    "status": "published",
+    "image": "images/diff-owned-20261121-01.jpg",
+    "media_id": "18100600475450058",
+    "published_at": "2026-12-03T15:01:42.913Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122136433484844963",
+    "fb_posted_at": "2026-12-03T15:01:52.532Z"
   },
   {
     "id": "2026-11-22-pkg-engine",
@@ -4888,8 +4893,11 @@
       "media/kh-2026-12-03-know-a-group-03.jpg"
     ],
     "caption": "Know a group that could use a few more hands?\n\nThe rink that's short on timekeepers. The hall that needs help with the Christmas supper. The trail society, the food bank, the seniors' lunch.\n\nPosting a role on Kootenay Helpers is free and takes about five minutes. I read every one and reply within 24 hours, and every visit goes straight back to the group's own page.\n\nSend this to someone who runs one.\n\n#kootenays #clubs #communityhall #volunteering #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18150268819589776",
+    "published_at": "2026-12-03T15:02:34.434Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-04-tomorrow",
