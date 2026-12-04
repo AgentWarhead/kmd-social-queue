@@ -3966,9 +3966,25 @@
     "verified_account": "gsuw_official"
   },
   {
-    "id": "ld-2026-11-27-still",
+    "id": "ld-2026-12-04-realorder",
     "account": "lapphund",
     "publish_at": "2026-12-04T16:00:00Z",
+    "caption": "We ordered our own. Here's what arrived.\n\nThe Northern Lights hoodie, the Winter Floof sweatshirt and four of the coasters, straight out of the box and onto our own table. No studio, just what showed up at the door.\n\nToday is the last day to order for Christmas delivery in Canada. In the US you have until December 9.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #LappyChristmas #suomenlapinkoira #DogMomGifts #LapphundDesigns",
+    "status": "pending",
+    "fb_skipped": true,
+    "images": [
+      "images/ld-20261204-realorder-01.jpg",
+      "images/ld-20261204-realorder-02.jpg",
+      "images/ld-20261204-realorder-03.jpg",
+      "images/ld-20261204-realorder-04.jpg",
+      "images/ld-20261204-realorder-05.jpg"
+    ],
+    "hook": "i-did-this"
+  },
+  {
+    "id": "ld-2026-11-27-still",
+    "account": "lapphund",
+    "publish_at": "2026-12-04T20:00:00Z",
     "caption": "Cabin plaid with a Lappy patch.\n\nRust, camel and cream check with a tricolour Lappy on a stitched-look patch in the corner, printed on both sides of a throw pillow. Made for the couch from first frost to spring.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #CabinDecor #suomenlapinkoira #ThrowPillow #LapphundDesigns",
     "status": "pending",
     "fb_skipped": true,
