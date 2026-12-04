@@ -42,6 +42,9 @@ BRANDS = {
         # Brett, 2026-09-17: two a day. Brett, 2026-10-14: one a day from 2026-10-16, after the harvest showed account
         # reach flat at about 130 a day while per-post median fell from 116 to 39 and new follows from 25 to 4 a fortnight.
         'posts_per_day': [('2026-10-16', 1), (None, 2)],
+        # Brett, 2026-12-04, one-day exemption for the real-order post: the real-order carousel takes the
+        # morning slot and the Cabin plaid pillow post moves to the afternoon, so December 4 carries two.
+        'day_overrides': {'2026-12-04': 2},
     },
     'list': {
         'name': 'The Kootenay List',
