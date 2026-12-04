@@ -3989,11 +3989,14 @@
     "account": "lapphund",
     "publish_at": "2026-12-04T20:00:00Z",
     "caption": "Cabin plaid with a Lappy patch.\n\nRust, camel and cream check with a tricolour Lappy on a stitched-look patch in the corner, printed on both sides of a throw pillow. Made for the couch from first frost to spring.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #CabinDecor #suomenlapinkoira #ThrowPillow #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261127-01.jpg",
     "ai": true,
-    "fb_ai_labeled": true
+    "fb_ai_labeled": true,
+    "media_id": "18348207088250822",
+    "published_at": "2026-12-04T20:01:54.955Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-11-28-still",
