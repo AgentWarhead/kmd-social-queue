@@ -5129,8 +5129,11 @@
     "publish_at": "2026-12-05T19:30:00Z",
     "story": "media/ks-2026-12-05-kaslo-light-up-story.jpg",
     "caption": "Kaslo Light Up! Christmas Parade and Tree Lighting, tonight #kootenayslate",
-    "status": "pending",
-    "fb_skipped": "an instagram story; nothing goes to facebook"
+    "status": "published",
+    "fb_skipped": "an instagram story; nothing goes to facebook",
+    "media_id": "17921388780263213",
+    "published_at": "2026-12-05T19:32:13.970Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-06-contra-dance-story",
