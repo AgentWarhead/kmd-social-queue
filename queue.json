@@ -4943,8 +4943,11 @@
     "video": "media/kh-2026-12-05-volunteer-day-film.mp4",
     "cover": "media/kh-2026-12-05-volunteer-day-film-cover.jpg",
     "caption": "Today is International Volunteer Day, and Kootenay Helpers is officially open.\n\nSomebody flips the pancakes. Somebody runs the rink clock. Somebody answers the fire call. Every Kootenay town runs on people who show up.\n\nWant to help? Pick your town and find a role that fits. It's free, and you don't need an account.\nNeed Helpers? Post a role free, and I reply within 24 hours.\n\nBe the somebody.\n\nkootenayhelpers.ca\n\n#kootenays #internationalvolunteerday #bethesomebody #volunteer #kootenayhelpers",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18112325939241802",
+    "published_at": "2026-12-05T15:02:01.691Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kl-2026-11-24-app",
@@ -5111,8 +5114,11 @@
     "publish_at": "2026-12-05T15:00:00Z",
     "story": "media/ks-2026-12-05-rock-creek-market-story.jpg",
     "caption": "42nd Annual Rock Creek Christmas Market, today #kootenayslate",
-    "status": "pending",
-    "fb_skipped": "an instagram story; nothing goes to facebook"
+    "status": "published",
+    "fb_skipped": "an instagram story; nothing goes to facebook",
+    "media_id": "17988570468103495",
+    "published_at": "2026-12-05T15:02:13.590Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-05-kaslo-light-up-story",
