@@ -4029,11 +4029,14 @@
     "account": "lapphund",
     "publish_at": "2026-12-06T16:00:00Z",
     "caption": "Bred to herd reindeer.\n\nEight Lappies, one in every coat, moving a reindeer herd across a sunny fell, printed on a sherpa blanket. The breed was made for this job in Lapland, and now it can keep you warm on the couch.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #HerdingDog #finsklapphund #CozyBlanket #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261130-01.jpg",
     "ai": true,
-    "fb_ai_labeled": true
+    "fb_ai_labeled": true,
+    "media_id": "17932365999184820",
+    "published_at": "2026-12-06T16:01:29.092Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-01-carousel",
