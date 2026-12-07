@@ -5428,7 +5428,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-07T16:00:00Z",
     "caption": "Two days left for Christmas delivery in the US.\n\nOrder by Wednesday, December 9 and it lands in time. Swipe for four small Lappy gifts: sticker sheets from $15, coasters at $16, mugs from $22 and ornaments at $24. In Canada or overseas, our Christmas cutoff has passed, so the gift card is the one that still makes it, by email.\n\nShop at lapphunddesigns.com\n.\n.\n#FinnishLapphund #DogMomGifts #suomenlapinkoira #LappyChristmas #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261207-01.jpg",
@@ -5442,7 +5442,10 @@
       "images/ld-20261207-09.jpg"
     ],
     "ai": true,
-    "hook": "if-you-know-this"
+    "hook": "if-you-know-this",
+    "media_id": "18110104937527121",
+    "published_at": "2026-12-07T16:02:58.893Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-08-still",
