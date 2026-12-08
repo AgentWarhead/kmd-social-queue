@@ -5461,10 +5461,13 @@
     "account": "lapphund",
     "publish_at": "2026-12-08T16:00:00Z",
     "caption": "Field Guide No. 1: the Reindeer Stare.\n\nHabitat: the front window. Duration: one to three hours. Cause: nothing you can see. Our best guess is a herd that left a very long time ago.\n\nHas yours been spotted doing it? Tell us where the lookout post is.\n.\n.\n#FinnishLapphund #DogHumour #finsklapphund #LappyLife #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261208.jpg",
-    "hook": "one-line-truth"
+    "hook": "one-line-truth",
+    "media_id": "18100427798149982",
+    "published_at": "2026-12-08T16:02:07.823Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-09-carousel",
