@@ -5076,8 +5076,11 @@
     "publish_at": "2026-12-08T17:00:00Z",
     "image": "media/kl-2026-12-08-card.jpg",
     "caption": "Know a good plumber, hairdresser or mechanic? Send their card.\n\nListings on The Kootenay List have a Send this card button. Tap it and your phone shares the business by text or email. Your friend gets a link to the page, with the name, what they do and the town.\n\nIt's a quick answer the next time someone asks if you know anyone who does floors.\n\nTry it on any listing at kootenaylist.ca\n\n#kootenaylist #kootenays #kootrocks #supportlocal #wordofmouth",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18123995621046295",
+    "published_at": "2026-12-08T17:01:41.481Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-11-26-reveal-reel",
@@ -5180,8 +5183,11 @@
     "publish_at": "2026-12-08T17:00:00Z",
     "image": "media/ks-2026-12-08-your-poster.jpg",
     "caption": "Your poster can hang on more than one corkboard.\n\nWhen your event goes on the Slate, it gets a paper of its own. A band night becomes a gig poster. A market hangs as a tag on a string. A class or a workshop goes up as a flyer, like the Ornament Design Make and Take Night at YXC Makerspace in Cranbrook, shown here.\n\nYou don't have to design anything. Open kootenayslate.ca/add on your phone, take a photo of the poster you already made, and the wall prints the rest.\n\nOrganisers, what are you putting on next?\n\n#kootenayslate #kootenays #eventorganizer #communityevents #smalltownbc",
-    "status": "pending",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "status": "published",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18107655281037188",
+    "published_at": "2026-12-08T17:01:51.006Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-09-christmas-posters",
