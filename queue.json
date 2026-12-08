@@ -5780,7 +5780,7 @@
     "id": "2026-12-08-keep-winter-jobs",
     "publish_at": "2026-12-08T15:00:00Z",
     "caption": "Stop waiting for spring to fix how people find you.\n\nWinter is the quiet stretch for a lot of Kootenay businesses, and these six jobs fit in it. None of them needs a website.\n\n1. Check you can still log in to your Google Business Profile.\n2. Add your holiday hours there before the 24th.\n3. Post a few photos of real jobs from this year.\n4. Answer your reviews, the good ones and the bad.\n5. Search your own business name on your phone and see what a stranger sees.\n6. Write down the five questions customers ask you most.\n\nSave this for a slow afternoon.\n\n#Kootenays #KootenayBusiness #GoogleBusinessProfile #SmallBusinessTips #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "stop-command",
     "images": [
       "images/keep-winter-jobs-20261222-01.jpg",
@@ -5791,6 +5791,11 @@
       "images/keep-winter-jobs-20261222-06.jpg",
       "images/keep-winter-jobs-20261222-07.jpg",
       "images/keep-winter-jobs-20261222-08.jpg"
-    ]
+    ],
+    "media_id": "18135514540801124",
+    "published_at": "2026-12-08T15:02:57.392Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122137000286844963",
+    "fb_posted_at": "2026-12-08T15:03:11.145Z"
   }
 ]
