@@ -43,6 +43,11 @@ def post(path, tok, **params):
     return _read(urllib.request.Request('%s/%s' % (API, path), data=urllib.parse.urlencode(params).encode(), method='POST'))
 
 
+def delete(path, tok):
+    """DELETE one object (a scheduled post being replaced). Only on the chair's instruction for a named id."""
+    return _read(urllib.request.Request('%s/%s?%s' % (API, path, urllib.parse.urlencode({'access_token': tok})), method='DELETE'))
+
+
 def post_file(path, tok, field, filename, data, **params):
     params['access_token'] = tok
     b = '----kmdq' + str(abs(hash(filename)))
