@@ -5483,7 +5483,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-09T16:00:00Z",
     "caption": "Six things first-time Lappy owners get wrong. Number 5 surprises most.\n\nThe recall, the apartment, the winter coat it doesn't need, and the summer haircut that makes a Lappy hotter, not cooler. Every one comes from the breed clubs or the breed standard.\n\nWhich one surprised you?\n.\n.\n#FinnishLapphund #DogBreeds #lapinkoira #PuppyTips #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261209-01.jpg",
@@ -5495,7 +5495,10 @@
       "images/ld-20261209-07.jpg",
       "images/ld-20261209-08.jpg"
     ],
-    "hook": "tease-the-item"
+    "hook": "tease-the-item",
+    "media_id": "18153035731594025",
+    "published_at": "2026-12-09T16:03:22.023Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-10-photo",
