@@ -5511,10 +5511,13 @@
     "account": "lapphund",
     "publish_at": "2026-12-10T16:00:00Z",
     "caption": "Show us the snow face.\n\nEvery Lappy has one: the frosted eyebrows, the white nose, the look that says five more minutes. This is Tundra's.\n\nPost yours in the comments. We want to see them all.\n.\n.\n#FinnishLapphund #SnowDog #finsklapphund #WinterDog #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261210.jpg",
-    "hook": "which-one-are-you"
+    "hook": "which-one-are-you",
+    "media_id": "17924670435533516",
+    "published_at": "2026-12-10T16:02:05.835Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-11-still",
