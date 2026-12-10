@@ -5667,7 +5667,7 @@
     "id": "2026-12-10-swipe-before-call",
     "publish_at": "2026-12-10T15:00:00Z",
     "caption": "Five things a customer looks for before they call you.\n\n1. Are you open right now? Hours buried in an old Facebook post are easy to miss.\n2. Can they tap your number? When I checked 156 Kootenay restaurant and café homepages in October, 84 had a phone number nobody could tap.\n3. Do the photos look like your real work, your real room, your real crew?\n4. Do you name their town? People search for the job and their own town.\n5. Is anyone still there? A copyright year from 2019 can read as closed.\n\nEach one is a small fix. A miss can send someone to the next name on the list.\n\nWhich number would trip up your customers first?\n\n#Kootenays #ShopLocal #SmallBusinessOwner #SmallBusinessTips #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "tease-item",
     "images": [
       "images/swipe-before-call-20261210-01.jpg",
@@ -5677,7 +5677,12 @@
       "images/swipe-before-call-20261210-05.jpg",
       "images/swipe-before-call-20261210-06.jpg",
       "images/swipe-before-call-20261210-07.jpg"
-    ]
+    ],
+    "media_id": "18078010937780013",
+    "published_at": "2026-12-10T15:02:07.563Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122137241414844963",
+    "fb_posted_at": "2026-12-10T15:02:19.546Z"
   },
   {
     "id": "2026-12-11-motion-winter-lookup",
