@@ -5302,9 +5302,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-10T15:30:00Z",
     "caption": "In this season of giving, we are thinking of the quiet kindnesses that so often go unseen.\n\nA meal left at a door. A call at just the right moment. A hand on a shoulder.\n\nBefore the year ends, a kindness print will find its way to someone whose kindness has touched others.\n\nA small gift, framed by hand and quietly offered, to say: you were noticed. You matter.\n\n#KindnessPrints #Kindness #SlocanValley #Kootenays #GivingArt",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-10-kindness-prints.jpg"
+    "image": "media/gsuw-2026-12-10-kindness-prints.jpg",
+    "media_id": "17920619892547518",
+    "published_at": "2026-12-10T15:31:56.792Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-11-wearable-art",
