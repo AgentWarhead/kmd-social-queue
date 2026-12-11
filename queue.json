@@ -5694,10 +5694,15 @@
     "id": "2026-12-11-motion-winter-lookup",
     "publish_at": "2026-12-11T15:00:00Z",
     "caption": "Best haircut in town, and nobody can find you online.\n\nSomeone asks their neighbour who does their hair. They get your name, look you up and find nothing. So they book with whoever shows up first.\n\nUntil December 19, Kootenay businesses get my Trailhead website for $1,500 + GST. That's $500 off. Or $375 to start and 12 monthly payments of $106 ($1,647 total). Work a few towns? Trailhead Plus gives each one its own page for $2,400 + GST, $800 off.\n\nOnly five spots, and I start when you sign.\n\nkootenaymade.ca/winter\n\n#Kootenays #KootenayBusiness #SmallBusinessWebsite #ShortVideo #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "contrast-pair",
     "video": "media/motion-winter-lookup-20261211.mp4",
-    "cover": "media/motion-winter-lookup-20261211-cover.jpg"
+    "cover": "media/motion-winter-lookup-20261211-cover.jpg",
+    "media_id": "18228973132338242",
+    "published_at": "2026-12-11T15:02:20.606Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1781742386233596",
+    "fb_posted_at": "2026-12-11T15:02:26.601Z"
   },
   {
     "id": "2026-12-12-winter-trailhead-builds",
@@ -5841,9 +5846,12 @@
     "publish_at": "2026-12-11T15:00:00Z",
     "image": "media/kh-2026-12-11-snow-angels.jpg",
     "caption": "Somebody shovels the walk before anyone's awake.\n\nCMHA Kootenays, based in Cranbrook, runs Snow Angels. You're assigned a senior or a neighbour with a physical disability, and you clear their path each time the snow tops an inch and a half.\n\nYou can be 14 or older, so it's a good one to do with a teenager or a roommate.\n\nAll it takes is a shovel, and a neighbour can get to their mailbox again.\n\nIt's on Kootenay Helpers, with a link straight to them.\n\nkootenayhelpers.ca\n\n#cranbrook #eastkootenay #snowangels #volunteer #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "18116065604228447",
+    "published_at": "2026-12-11T15:02:39.966Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-12-same-six-people",
