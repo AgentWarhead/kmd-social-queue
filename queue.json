@@ -5834,5 +5834,83 @@
     "verified_account": "kootenaymadedigital",
     "fb_post_id": "1001276889744302_122137000286844963",
     "fb_posted_at": "2026-12-08T15:03:11.145Z"
+  },
+  {
+    "id": "kh-2026-12-11-snow-angels",
+    "account": "helpers",
+    "publish_at": "2026-12-11T15:00:00Z",
+    "image": "media/kh-2026-12-11-snow-angels.jpg",
+    "caption": "Somebody shovels the walk before anyone's awake.\n\nCMHA Kootenays, based in Cranbrook, runs Snow Angels. You're assigned a senior or a neighbour with a physical disability, and you clear their path each time the snow tops an inch and a half.\n\nYou can be 14 or older, so it's a good one to do with a teenager or a roommate.\n\nAll it takes is a shovel, and a neighbour can get to their mailbox again.\n\nIt's on Kootenay Helpers, with a link straight to them.\n\nkootenayhelpers.ca\n\n#cranbrook #eastkootenay #snowangels #volunteer #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2026-12-12-same-six-people",
+    "account": "helpers",
+    "publish_at": "2026-12-12T15:00:00Z",
+    "image": "media/kh-2026-12-12-same-six-people.jpg",
+    "caption": "The same six people run everything.\n\nThey set up the chairs. They run the raffle. They stay to clean the kitchen. Then they do it again next month.\n\nIf that's your group, you probably don't need a hundred volunteers. You need three or four, and they're out there. Most of them just don't know you're looking.\n\nThat's what Kootenay Helpers is for. Post what you need, in about five minutes, free. I read every role myself and reply within 24 hours.\n\nSend this to one of your six.\n\nkootenayhelpers.ca/post-a-role\n\n#kootenays #nonprofit #communityhall #volunteers #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "sweeping-claim"
+  },
+  {
+    "id": "kh-2026-12-13-cant-commit-every-week",
+    "account": "helpers",
+    "publish_at": "2026-12-13T15:00:00Z",
+    "images": [
+      "media/kh-2026-12-13-cant-commit-every-week-01.jpg",
+      "media/kh-2026-12-13-cant-commit-every-week-02.jpg",
+      "media/kh-2026-12-13-cant-commit-every-week-03.jpg",
+      "media/kh-2026-12-13-cant-commit-every-week-04.jpg",
+      "media/kh-2026-12-13-cant-commit-every-week-05.jpg",
+      "media/kh-2026-12-13-cant-commit-every-week-06.jpg"
+    ],
+    "caption": "You'd help, but you can't commit to every week.\n\nThat's most of us. Shift work, kids, a truck that's always in the shop.\n\nSo here are a few roles that fit a busy life. Some are a single morning. Some you can pick up when your schedule allows. Swipe through, and each one is on Kootenay Helpers with a link straight to the group.\n\nA couple will want a quick chat or some training first. The group will tell you.\n\nSave this for the next free weekend.\n\nkootenayhelpers.ca\n\n#kootenays #fernie #trailbc #weekendplans #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "if-you-x"
+  },
+  {
+    "id": "kh-2026-12-14-you-moved-here",
+    "account": "helpers",
+    "publish_at": "2026-12-14T15:00:00Z",
+    "image": "media/kh-2026-12-14-you-moved-here.jpg",
+    "caption": "You moved here two years ago and you still only know your neighbours.\n\nMy wife and I moved to Castlegar in 2023, so I get it. Small towns are friendly, but the door in isn't always obvious.\n\nHere's one. Work a shift beside someone and you know them by the end of it. The rink, the food bank, the trail crew, the hall supper. You turn up as a stranger and leave with three people who say hi at the grocery store.\n\nPick your town on Kootenay Helpers and see what's open.\n\nHow did you meet people when you moved here?\n\n#castlegar #kootenays #newintown #smalltown #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2026-12-15-library-own-page",
+    "account": "helpers",
+    "publish_at": "2026-12-15T15:00:00Z",
+    "image": "media/kh-2026-12-15-library-own-page.jpg",
+    "caption": "Last week the Nelson Public Library got in touch.\n\nTheir board seat was listed under the City of Nelson, and they asked for a page of their own. So I built one that day, with their volunteer team and the board seat both on it. The Friends of the Nelson Library are on too. They run the book sales.\n\nThat's how this works. If your group is listed and something's off, tell me and I'll fix it. If you'd like to run your page yourself, you can claim it in about two minutes.\n\nIs your group on there yet? Have a look.\n\nkootenayhelpers.ca\n\n#nelsonbc #westkootenay #library #nonprofit #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "i-did-this"
+  },
+  {
+    "id": "kh-2026-12-16-been-meaning-film",
+    "account": "helpers",
+    "publish_at": "2026-12-16T15:00:00Z",
+    "video": "media/kh-2026-12-16-been-meaning-film.mp4",
+    "cover": "media/kh-2026-12-16-been-meaning-film-cover.jpg",
+    "caption": "You've been saying \"I should really help out somewhere\" for about three years now.\n\nIt's not laziness. It's that nobody tells you where to start.\n\nSo here's where. Pick your town. Tap the kind of help that sounds like you. Every role links straight to the group that needs you, and you don't need an account.\n\nIt takes about a minute to find something. The hard part was always knowing where to look.\n\nBe the somebody.\n\nkootenayhelpers.ca\n\n#kootenays #volunteer #bethesomebody #smalltown #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2026-12-17-four-likes",
+    "account": "helpers",
+    "publish_at": "2026-12-17T15:00:00Z",
+    "image": "media/kh-2026-12-17-four-likes.jpg",
+    "caption": "You posted on Facebook that you need help. Four likes. No volunteers.\n\nIt's not that nobody cares. Your post reached the people who already follow you, and most of them are already helping.\n\nThe people you need are the ones who've never heard of your group. They're searching by town and by the kind of thing they'd like to do.\n\nPut your role where they're looking. Posting on Kootenay Helpers is free and takes about five minutes. New roles also go out in a Sunday email to people nearby.\n\nKnow a group in this spot? Send it to them.\n\nkootenayhelpers.ca/post-a-role\n\n#kootenays #nonprofit #volunteerrecruitment #communitygroups #kootenayhelpers",
+    "status": "pending",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "hook": "pov"
   }
 ]
