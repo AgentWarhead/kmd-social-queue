@@ -5527,10 +5527,13 @@
     "account": "lapphund",
     "publish_at": "2026-12-11T16:00:00Z",
     "caption": "Missed the Christmas cutoff? This one arrives by email.\n\nThe Lapphund Designs gift card comes in $10, $25, $50 and $100, and it lets them pick the design in their own Lappy's coat.\n\nFind it at lapphunddesigns.com\n.\n.\n#FinnishLapphund #LastMinuteGift #suomenlapinkoira #DogLoverGift #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261211.jpg",
-    "hook": "if-you-know-this"
+    "hook": "if-you-know-this",
+    "media_id": "18163681318508094",
+    "published_at": "2026-12-11T16:01:58.482Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-12-carousel",
