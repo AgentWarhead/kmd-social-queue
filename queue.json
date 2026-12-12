@@ -5714,7 +5714,7 @@
     "id": "2026-12-12-winter-trailhead-builds",
     "publish_at": "2026-12-12T15:00:00Z",
     "caption": "What $1,500 builds for a small business.\n\nThese screens are from Mica Hair Studio, a concept build I made to show the Trailhead. The salon and its town are invented. The work is what you would get: a first screen that says what you do, prices people can read before they book, hours and directions that hold up, and every page made for a phone.\n\nUntil December 19, Kootenay businesses get the Trailhead for $1,500 + GST, $500 off, or $375 to start and 12 monthly payments of $106 ($1,647 total). The words are written for you and the domain is in your name.\n\nkootenaymade.ca/winter\n\n#Kootenays #KootenayBusiness #SmallBusinessWebsite #WebDesign #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "under-price",
     "images": [
       "images/winter-trailhead-builds-20261212-01.jpg",
@@ -5723,7 +5723,12 @@
       "images/winter-trailhead-builds-20261212-04.jpg",
       "images/winter-trailhead-builds-20261212-05.jpg",
       "images/winter-trailhead-builds-20261212-06.jpg"
-    ]
+    ],
+    "media_id": "18026120258726435",
+    "published_at": "2026-12-12T15:02:09.019Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122137475174844963",
+    "fb_posted_at": "2026-12-12T15:02:24.321Z"
   },
   {
     "id": "2026-12-13-question-shoutout",
@@ -5865,9 +5870,12 @@
     "publish_at": "2026-12-12T15:00:00Z",
     "image": "media/kh-2026-12-12-same-six-people.jpg",
     "caption": "The same six people run everything.\n\nThey set up the chairs. They run the raffle. They stay to clean the kitchen. Then they do it again next month.\n\nIf that's your group, you probably don't need a hundred volunteers. You need three or four, and they're out there. Most of them just don't know you're looking.\n\nThat's what Kootenay Helpers is for. Post what you need, in about five minutes, free. I read every role myself and reply within 24 hours.\n\nSend this to one of your six.\n\nkootenayhelpers.ca/post-a-role\n\n#kootenays #nonprofit #communityhall #volunteers #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "sweeping-claim"
+    "hook": "sweeping-claim",
+    "media_id": "18003758115046547",
+    "published_at": "2026-12-12T15:02:34.006Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-13-cant-commit-every-week",
