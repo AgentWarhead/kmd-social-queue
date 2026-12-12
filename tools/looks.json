@@ -140,6 +140,34 @@
    "ground": "yellow",
    "object": "business card",
    "business": "Fit Floors"
+  },
+  "kl-2026-12-14-fridge-sheet": {
+   "look": "fridge door sheet",
+   "ground": "silt",
+   "object": "fridge magnet"
+  },
+  "kl-2026-12-15-winter-tires": {
+   "look": "tread strip carousel",
+   "ground": "blue",
+   "object": "winter tire symbol",
+   "business": "every live /tire-shops entry by name (32, 14 towns), incl. the 4 Trail shops named in kl-2026-10-29"
+  },
+  "kl-2026-12-16-main-street-reel": {
+   "look": "street scroll recording",
+   "ground": "cedar",
+   "object": "main street page",
+   "business": "none featured; the scroll passes about 26 Main Street storefronts"
+  },
+  "kl-2026-12-17-your-hours": {
+   "look": "annotated capture",
+   "ground": "kraft",
+   "object": "drawn arrow",
+   "business": "Sparwood Cleaning Services"
+  },
+  "kl-2026-12-18-business-licence": {
+   "look": "framed certificate",
+   "ground": "yellow",
+   "object": "picture frame"
   }
  }
 }

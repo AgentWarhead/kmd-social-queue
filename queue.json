@@ -5997,5 +5997,62 @@
     "status": "pending",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
     "hook": "i-did-this"
+  },
+  {
+    "id": "kl-2026-12-14-fridge-sheet",
+    "account": "list",
+    "publish_at": "2026-12-14T17:00:00Z",
+    "image": "media/kl-2026-12-14-fridge-sheet.jpg",
+    "caption": "The numbers for a bad night, on one page.\n\nI made a free sheet for Kootenay homes. It has the lines for a gas leak, a poison call and a spill on land or water, the nurse line, the power outage lines, and a box to write in your own RCMP detachment and hospital.\n\nIt's made to be printed and pinned to the fridge, so it's there when the power is out and your phone is low.\n\nPrint it tonight, while everything works.\n\nkootenaylist.ca/essentials/sheet\n\n#kootenaylist #kootenays #supportlocalbc #kootenayliving #knowyourtown",
+    "status": "pending",
+    "hook": "named object",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "kl-2026-12-15-winter-tires",
+    "account": "list",
+    "publish_at": "2026-12-15T17:00:00Z",
+    "images": [
+      "media/kl-2026-12-15-winter-tires-01.jpg",
+      "media/kl-2026-12-15-winter-tires-02.jpg",
+      "media/kl-2026-12-15-winter-tires-03.jpg",
+      "media/kl-2026-12-15-winter-tires-04.jpg",
+      "media/kl-2026-12-15-winter-tires-05.jpg"
+    ],
+    "caption": "A flat on the pass, a slow leak, or still on summer tires?\n\nI've put every tire shop on The Kootenay List into one swipe, town by town, from Cranbrook and Creston to Nelson, Nakusp and Fernie. Swipe to find the ones near you.\n\nSave this one for the morning you look outside and the car is white.\n\nAddresses and numbers for all of them are at kootenaylist.ca/tire-shops\n\n#kootenaylist #cranbrook #shoplocal #winterdriving #findlocal",
+    "status": "pending",
+    "hook": "question with stakes",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "kl-2026-12-16-main-street-reel",
+    "account": "list",
+    "publish_at": "2026-12-16T17:00:00Z",
+    "video": "media/kl-2026-12-16-main-street-reel.mp4",
+    "cover": "media/kl-2026-12-16-main-street-reel-cover.jpg",
+    "caption": "Every business that gets a day in the window on The Kootenay List keeps a storefront on Main Street.\n\nI built Main Street as one long page with a storefront for each of them, newest first. Each one shows the town, the day it had the window and a few lines in the owner's own words. Scroll it and you'll pass a jiu-jitsu gym in Creston, a timber home builder in Meadow Creek and a window cleaner in Castlegar.\n\nOwn a Kootenay business? Claim your listing, add your own words and a photo or logo, and you join the line.\n\nWalk it at kootenaylist.ca/main-street\n\n#kootenaylist #creston #supportlocal #smallbusinessbc #hometownpride",
+    "status": "pending",
+    "hook": "named local thing",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "kl-2026-12-17-your-hours",
+    "account": "list",
+    "publish_at": "2026-12-17T17:00:00Z",
+    "image": "media/kl-2026-12-17-your-hours.jpg",
+    "caption": "The week before Christmas, people look a business up before they drive over. Are your hours on your listing?\n\nWhen you claim your listing on The Kootenay List, you can add your weekly hours, and the listing shows them the way you filed them. Sparwood Cleaning Services did, so anyone checking can see when they work on weekdays and on weekends.\n\nClaiming is free and takes a few minutes. While you're there, you can add your own words, photos and a link to book.\n\nClaim yours at kootenaylist.ca/claim\n\n#kootenaylist #sparwood #shopsmall #smallbusinessowner #localbusiness",
+    "status": "pending",
+    "hook": "question with stakes",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "kl-2026-12-18-business-licence",
+    "account": "list",
+    "publish_at": "2026-12-18T17:00:00Z",
+    "image": "media/kl-2026-12-18-business-licence.jpg",
+    "caption": "Starting a business in the Kootenays? The first question is who issues the licence.\n\nInside a town, it's your town hall. Outside one, your regional district is in charge, and most rural areas need no business licence at all.\n\nI put it on one page on The Kootenay List, town by town and place by place, with a link to the right office for each. Pick your town and you'll see where to ask.\n\nFind yours at kootenaylist.ca/business-licence\n\n#kootenaylist #kootenays #buylocalbc #bcentrepreneur #startupbc",
+    "status": "pending",
+    "hook": "question with stakes",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
   }
 ]
