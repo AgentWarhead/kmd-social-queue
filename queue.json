@@ -6174,5 +6174,66 @@
     "status": "pending",
     "hook": "which-one-are-you",
     "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-21-longest-night",
+    "account": "slate",
+    "publish_at": "2026-12-21T17:00:00Z",
+    "image": "media/ks-2026-12-21-longest-night.jpg",
+    "caption": "Monday is the longest night of the year, and there's something on from morning into the dark.\n\nIn Nelson, Solstice Story Time is at Chako Mika Mall from 2:30 to 3 pm. In Fauquier, the Winter Solstice Bonfire and Candle Making runs 4 to 6 pm at 806 Applegrove Road, and it's free. At Panorama Mountain Resort, Live Ice Carving goes from 9 am to 4 pm.\n\nIn Nelson the sun sets at 4:51 pm that day, after 8 hours and 9 minutes of daylight.\n\nWhich one are you going to?\n\nkootenayslate.ca\n\n#kootenayslate #wintersolstice #nelsonbc #fauquier #longestnight",
+    "status": "pending",
+    "hook": "dated moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-22-santa-slopes-reel",
+    "account": "slate",
+    "publish_at": "2026-12-22T17:00:00Z",
+    "video": "media/ks-2026-12-22-santa-slopes-reel.mp4",
+    "cover": "media/ks-2026-12-22-santa-slopes-reel-cover.jpg",
+    "caption": "Santa is hitting the slopes before his big night, and you can find him on three hills.\n\nOn Wednesday, Santa visits Kimberley Alpine Resort around 12 pm, with kids' activities from 1 to 3 pm. On Thursday, he's at Whitewater all day by the Skier Services building. Kimberley Alpine Resort also has Photos with Santa in the Plaza from 1 to 3 pm, and Panorama has Photos with Santa and Mrs. Claus at The Big Chair at Ski Tip Lodge, also 1 to 3 pm.\n\nTag someone who needs a photo with Santa this year.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #santaclaus #kimberleybc #skiseason #christmaseve",
+    "status": "pending",
+    "hook": "named local thing",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-23-only-in-the-kootenays-2",
+    "account": "slate",
+    "publish_at": "2026-12-23T17:00:00Z",
+    "images": [
+      "media/ks-2026-12-23-only-in-the-kootenays-2-01.jpg",
+      "media/ks-2026-12-23-only-in-the-kootenays-2-02.jpg",
+      "media/ks-2026-12-23-only-in-the-kootenays-2-03.jpg",
+      "media/ks-2026-12-23-only-in-the-kootenays-2-04.jpg"
+    ],
+    "caption": "Only in the Kootenays, No. 2: three more things on this week that I can't picture anywhere else.\n\nToday from 1 to 2 pm, the Nelson Museum, Archives & Gallery runs its Cold War Bunker Tour. On Christmas Eve at 1 pm, Club de Tricot meets at the AFKO on Baker Street in Nelson, and it's free. And on Sunday from 5 to 10 pm, Encore Brewing in Cranbrook has Laser Bowling at $40 an hour.\n\nA Cold War bunker, a French knitting club and laser bowling. Every Wednesday I pick three more.\n\nWhich one would you try first?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #nelsonbc #cranbrookbc #kootenaylife",
+    "status": "pending",
+    "hook": "named local thing",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-24-christmas-day-company",
+    "account": "slate",
+    "publish_at": "2026-12-24T17:00:00Z",
+    "images": [
+      "media/ks-2026-12-24-christmas-day-company-01.jpg",
+      "media/ks-2026-12-24-christmas-day-company-02.jpg",
+      "media/ks-2026-12-24-christmas-day-company-03.jpg",
+      "media/ks-2026-12-24-christmas-day-company-04.jpg"
+    ],
+    "caption": "If you'd like somewhere to be on Christmas Day, here are three places.\n\nIn Creston, Demetre's No One Eats Alone Christmas Dinner is at 1 pm at the Creston Legion, Branch 29. Reservations are required. At Whitewater near Nelson, the lifts run 11 am to 3 pm and the Day Lodge is open 10:15 am to 3:15 pm. In Kimberley, Buckhorn and Main Mountain Eatery serves a Christmas Dinner Buffet from 5 to 9 pm, with reservations by email.\n\nSave this for tomorrow, and send it to a friend.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #christmasday #crestonbc #kimberleybc #christmasdinner",
+    "status": "pending",
+    "hook": "if-you-x",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-25-pick-your-boxing-day",
+    "account": "slate",
+    "publish_at": "2026-12-25T17:00:00Z",
+    "image": "media/ks-2026-12-25-pick-your-boxing-day.jpg",
+    "caption": "Merry Christmas from me and the Slate.\n\nNow the vote. Tomorrow is Boxing Day, and two nights out want your Saturday. Finley's Bar & Grill in Nelson starts its Boxing Day Bash at 12 pm, with no cover before 10 pm. The Double Barrel in Castlegar has the Boxing Day Banger from 9 pm to 2 am, and tickets are $20.\n\nAn afternoon start in Nelson, or a late night in Castlegar? Vote in the comments: Nelson or Castlegar.\n\nkootenayslate.ca\n\n#kootenayslate #boxingday #pickyourfriday #nelsonbc #castlegarbc",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
   }
 ]
