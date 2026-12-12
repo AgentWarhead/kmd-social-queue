@@ -168,6 +168,32 @@
    "look": "framed certificate",
    "ground": "yellow",
    "object": "picture frame"
+  },
+  "kl-2026-12-21-bingo": {
+   "look": "bingo card",
+   "ground": "rust",
+   "object": "bingo grid"
+  },
+  "kl-2026-12-22-starter-pack-reel": {
+   "look": "search cut reel",
+   "ground": "night",
+   "object": "search field",
+   "business": "Bread & Butter (Kimberley); Chuckureese Abattoir (Creston); Amethyst Flower Farm (Castlegar); Backroads Brewing Company and Nelson Brewing Company (Nelson); readable in the results"
+  },
+  "kl-2026-12-23-say-it-like-a-local": {
+   "look": "pronunciation poster",
+   "ground": "slate",
+   "object": "town names"
+  },
+  "kl-2026-12-24-guess-the-town": {
+   "look": "guess the town carousel",
+   "ground": "dusk",
+   "object": "question mark"
+  },
+  "kl-2026-12-25-town-tree-reel": {
+   "look": "lit name tree",
+   "ground": "cedar",
+   "object": "christmas tree"
   }
  }
 }
