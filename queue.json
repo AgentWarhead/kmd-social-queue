@@ -6111,5 +6111,68 @@
     "status": "pending",
     "hook": "dated moment",
     "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2026-12-14-santa-tracker",
+    "account": "slate",
+    "publish_at": "2026-12-14T17:00:00Z",
+    "images": [
+      "media/ks-2026-12-14-santa-tracker-01.jpg",
+      "media/ks-2026-12-14-santa-tracker-02.jpg",
+      "media/ks-2026-12-14-santa-tracker-03.jpg",
+      "media/ks-2026-12-14-santa-tracker-04.jpg",
+      "media/ks-2026-12-14-santa-tracker-05.jpg",
+      "media/ks-2026-12-14-santa-tracker-06.jpg"
+    ],
+    "caption": "Santa tracker: four stops in the Kootenays this week.\n\nOn Wednesday at 10 am he's at Kootenay Family Place in Castlegar for the Annual Family Christmas Celebration, until 1 pm. At 10:45 am he's at the Kimberley Public Library for Storytime with Santa, free, until 12 pm. Castlegar and Kimberley are a long drive apart, so I won't ask how he does it.\n\nOn Friday he visits the Salmo Outdoor Christmas MarketFest on 4th Street, 4 to 7 pm. On Sunday, Father Christmas is at the Lambi House at Alight The Fort in Fort Steele, 3 to 6 pm.\n\nSwipe for every stop and save this one.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #santaclaus #castlegarbc #kimberleybc #christmasinbc",
+    "status": "pending",
+    "hook": "tease-item",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-15-quiz-nights",
+    "account": "slate",
+    "publish_at": "2026-12-15T17:00:00Z",
+    "image": "media/ks-2026-12-15-quiz-nights.jpg",
+    "caption": "There's trivia or bingo somewhere in the Kootenays every night from tonight to Friday.\n\nTonight it's trivia at The Double Barrel in Castlegar and music bingo at Fire Hall Kitchen & Tap in Cranbrook, both at 7 pm. Wednesday has trivia at Wild North Brewing in Creston at 6 pm and at The Fernie Taphouse at 7. Thursday brings trivia at Encore Brewing in Cranbrook and music bingo at Jimmy's Pub in Creston. On Friday, bingo at the McArthur Centre in Greenwood opens its doors at 5 pm.\n\nWarm-up question: Kimberley is named after a famous mine on another continent. Which one? Put your answer in the comments.\n\nkootenayslate.ca\n\n#kootenayslate #trivianight #musicbingo #crestonbc #cranbrook",
+    "status": "pending",
+    "hook": "game",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-16-only-in-the-kootenays",
+    "account": "slate",
+    "publish_at": "2026-12-16T17:00:00Z",
+    "images": [
+      "media/ks-2026-12-16-only-in-the-kootenays-01.jpg",
+      "media/ks-2026-12-16-only-in-the-kootenays-02.jpg",
+      "media/ks-2026-12-16-only-in-the-kootenays-03.jpg",
+      "media/ks-2026-12-16-only-in-the-kootenays-04.jpg"
+    ],
+    "caption": "Only in the Kootenays, No. 1: three things on this week that I can't picture anywhere else.\n\nOn Sunday at 3 pm, the 6th Annual Santa Bicycle Ride meets at Nelson Brewing Company. On Thursday at 6 pm, Casey's Community House in Creston holds a holiday art event called Christmas Donkey. And on Sunday from 4:30 to 8 pm, The Vallican Whole hosts its Solstice Community Potluck, free.\n\nA Santa bicycle ride, a Christmas Donkey and a solstice potluck in the Slocan Valley. Every Wednesday I'll pick three more.\n\nWhich one are you going to?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #nelsonbc #crestonbc #slocanvalley",
+    "status": "pending",
+    "hook": "named local thing",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-17-weekend-of-lights-reel",
+    "account": "slate",
+    "publish_at": "2026-12-17T17:00:00Z",
+    "video": "media/ks-2026-12-17-weekend-of-lights-reel.mp4",
+    "cover": "media/ks-2026-12-17-weekend-of-lights-reel-cover.jpg",
+    "caption": "One weekend, four towns, from Fort Steele to Nelson.\n\nAlight The Fort runs Friday to Sunday, 2 pm to 8 pm, at Fort Steele Heritage Town. On Friday, the Salmo Outdoor Christmas MarketFest is on 4th Street from 4 to 7 pm. Saturday brings the Baynes Lake Community Christmas Parade. Then on Sunday at 6 pm, the Nelson Lighted Boat Parade is at the Nelson City Pier.\n\nPick a town, bring a toque, and tag who's coming with you.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #christmaslights #fortsteele #salmobc #nelsonbc",
+    "status": "pending",
+    "hook": "dated moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "ks-2026-12-18-pick-your-friday",
+    "account": "slate",
+    "publish_at": "2026-12-18T17:00:00Z",
+    "image": "media/ks-2026-12-18-pick-your-friday.jpg",
+    "caption": "Pick your Friday: two Christmas movies tonight, and you can only be in one town.\n\nIn Fernie, A Charlie Brown Christmas plays at the Elks Hall with a live jazz quartet. Doors open at 7 pm and the show starts at 8. Tickets are $20.88 for adults and $10.60 for ages 3 to 18.\n\nIn Castlegar, the Old Castle Theatre screens Christmas Vacation at 7 pm.\n\nLive jazz with Charlie Brown, or Christmas Vacation on the big screen? Vote in the comments: Fernie or Castlegar.\n\nkootenayslate.ca\n\n#kootenayslate #pickyourfriday #christmasmovies #fernie #castlegarbc",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
   }
 ]
