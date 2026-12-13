@@ -5737,9 +5737,14 @@
     "id": "2026-12-13-question-shoutout",
     "publish_at": "2026-12-13T15:00:00Z",
     "caption": "Every town here has a business more people should know.\n\nThe welder who fixed what three others turned down. The bakery that sells out early. The shop up a side street that locals find without thinking and visitors walk right past.\n\nI build websites for Kootenay businesses, so I am always glad to hear about a good one. This one is a question, and a single line is plenty. Tag them if you like.\n\nWhich Kootenay business deserves to be easier to find?\n\n#Kootenays #ShopLocal #KootenayBusiness #ShoutOut #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "sweeping-claim",
-    "image": "images/question-shoutout-20261213-01.jpg"
+    "image": "images/question-shoutout-20261213-01.jpg",
+    "media_id": "18368603527220113",
+    "published_at": "2026-12-13T15:01:42.195Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122137604492844963",
+    "fb_posted_at": "2026-12-13T15:01:47.180Z"
   },
   {
     "id": "2026-12-14-winter-several-towns",
@@ -5893,9 +5898,12 @@
       "media/kh-2026-12-13-cant-commit-every-week-06.jpg"
     ],
     "caption": "You'd help, but you can't commit to every week.\n\nThat's most of us. Shift work, kids, a truck that's always in the shop.\n\nSo here are a few roles that fit a busy life. Some are a single morning. Some you can pick up when your schedule allows. Swipe through, and each one is on Kootenay Helpers with a link straight to the group.\n\nA couple will want a quick chat or some training first. The group will tell you.\n\nSave this for the next free weekend.\n\nkootenayhelpers.ca\n\n#kootenays #fernie #trailbc #weekendplans #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "if-you-x"
+    "hook": "if-you-x",
+    "media_id": "18129038233905723",
+    "published_at": "2026-12-13T15:02:50.247Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-14-you-moved-here",
