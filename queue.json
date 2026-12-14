@@ -5753,7 +5753,7 @@
     "id": "2026-12-14-winter-several-towns",
     "publish_at": "2026-12-14T15:00:00Z",
     "caption": "POV: you work in four towns and show up in one.\n\nPeople search for the job and their own town, like furnace repair Nelson or deck builder Trail. If your site only talks about Castlegar, those searches can land on someone else.\n\nTrailhead Plus gives every town you serve its own page, plus 20 guides answering what customers ask before they hire. Until December 19 it is $2,400 + GST for Kootenay businesses, $800 off. Or $600 to start and 12 monthly payments of $170 ($2,640 total).\n\nThe five spots are shared with the Trailhead.\n\nkootenaymade.ca/winter\n\n#Kootenays #KootenayTrades #Contractors #LocalSEO #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
     "images": [
       "images/winter-several-towns-20261214-01.jpg",
@@ -5761,7 +5761,12 @@
       "images/winter-several-towns-20261214-03.jpg",
       "images/winter-several-towns-20261214-04.jpg",
       "images/winter-several-towns-20261214-05.jpg"
-    ]
+    ],
+    "media_id": "18123737921081728",
+    "published_at": "2026-12-14T15:02:30.720Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122137716104844963",
+    "fb_posted_at": "2026-12-14T15:02:41.548Z"
   },
   {
     "id": "2026-12-15-diff-domain-name",
@@ -5914,9 +5919,12 @@
     "publish_at": "2026-12-14T15:00:00Z",
     "image": "media/kh-2026-12-14-you-moved-here.jpg",
     "caption": "You moved here two years ago and you still only know your neighbours.\n\nMy wife and I moved to Castlegar in 2023, so I get it. Small towns are friendly, but the door in isn't always obvious.\n\nHere's one. Work a shift beside someone and you know them by the end of it. The rink, the food bank, the trail crew, the hall supper. You turn up as a stranger and leave with three people who say hi at the grocery store.\n\nPick your town on Kootenay Helpers and see what's open.\n\nHow did you meet people when you moved here?\n\n#castlegar #kootenays #newintown #smalltown #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "17895682851457894",
+    "published_at": "2026-12-14T15:02:51.739Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-15-library-own-page",
