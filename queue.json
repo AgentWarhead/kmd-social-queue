@@ -6040,9 +6040,12 @@
     "publish_at": "2026-12-14T17:00:00Z",
     "image": "media/kl-2026-12-14-fridge-sheet.jpg",
     "caption": "The numbers for a bad night, on one page.\n\nI made a free sheet for Kootenay homes. It has the lines for a gas leak, a poison call and a spill on land or water, the nurse line, the power outage lines, and a box to write in your own RCMP detachment and hospital.\n\nIt's made to be printed and pinned to the fridge, so it's there when the power is out and your phone is low.\n\nPrint it tonight, while everything works.\n\nkootenaylist.ca/essentials/sheet\n\n#kootenaylist #kootenays #supportlocalbc #kootenayliving #knowyourtown",
-    "status": "pending",
+    "status": "published",
     "hook": "named object",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18137770870664718",
+    "published_at": "2026-12-14T17:01:58.952Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-15-winter-tires",
@@ -6161,9 +6164,12 @@
       "media/ks-2026-12-14-santa-tracker-06.jpg"
     ],
     "caption": "Santa tracker: four stops in the Kootenays this week.\n\nOn Wednesday at 10 am he's at Kootenay Family Place in Castlegar for the Annual Family Christmas Celebration, until 1 pm. At 10:45 am he's at the Kimberley Public Library for Storytime with Santa, free, until 12 pm. Castlegar and Kimberley are a long drive apart, so I won't ask how he does it.\n\nOn Friday he visits the Salmo Outdoor Christmas MarketFest on 4th Street, 4 to 7 pm. On Sunday, Father Christmas is at the Lambi House at Alight The Fort in Fort Steele, 3 to 6 pm.\n\nSwipe for every stop and save this one.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #santaclaus #castlegarbc #kimberleybc #christmasinbc",
-    "status": "pending",
+    "status": "published",
     "hook": "tease-item",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18133471045850666",
+    "published_at": "2026-12-14T17:02:54.728Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-15-quiz-nights",
