@@ -5576,10 +5576,13 @@
     "account": "lapphund",
     "publish_at": "2026-12-14T16:00:00Z",
     "caption": "SITUATION WANTED: experienced reindeer herder.\n\nSeeks new herd. Will accept toddlers, cats or the vacuum. Loud, punctual and available immediately. Fenced yard preferred.\n\nWhat job has your Lappy given itself?\n.\n.\n#FinnishLapphund #DogHumour #suomenlapinkoira #LappyLife #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261214.jpg",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "18137944126767383",
+    "published_at": "2026-12-14T16:02:34.260Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-15-carousel",
