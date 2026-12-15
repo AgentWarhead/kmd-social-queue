@@ -5778,9 +5778,14 @@
     "id": "2026-12-15-diff-domain-name",
     "publish_at": "2026-12-15T15:00:00Z",
     "caption": "Underrated website advice: check whose name is on your domain.\n\nThe domain is the address people type to find you. Whoever it is registered to controls the website and the email that run on it. Some owners only learn it was in their old web person's name when that person stops answering.\n\nOn every site I build, the domain is registered in your name from day one. The site files sit in GitHub under your own login. You pay no Squarespace or Wix bill to keep it up. On Own It Monthly, the choice of where it lives opens at the final payment.\n\nDo you know whose name your domain is in?\n\n#Kootenays #KootenayBusiness #OwnYourWebsite #SmallBusinessTips #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "labeled-advice",
-    "image": "images/diff-domain-name-20261215-01.jpg"
+    "image": "images/diff-domain-name-20261215-01.jpg",
+    "media_id": "17918372256516874",
+    "published_at": "2026-12-15T15:02:30.921Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122137840208844963",
+    "fb_posted_at": "2026-12-15T15:02:36.624Z"
   },
   {
     "id": "2026-12-16-winter-slow-season",
@@ -5938,9 +5943,12 @@
     "publish_at": "2026-12-15T15:00:00Z",
     "image": "media/kh-2026-12-15-library-own-page.jpg",
     "caption": "Last week the Nelson Public Library got in touch.\n\nTheir board seat was listed under the City of Nelson, and they asked for a page of their own. So I built one that day, with their volunteer team and the board seat both on it. The Friends of the Nelson Library are on too. They run the book sales.\n\nThat's how this works. If your group is listed and something's off, tell me and I'll fix it. If you'd like to run your page yourself, you can claim it in about two minutes.\n\nIs your group on there yet? Have a look.\n\nkootenayhelpers.ca\n\n#nelsonbc #westkootenay #library #nonprofit #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "i-did-this"
+    "hook": "i-did-this",
+    "media_id": "18111566813357430",
+    "published_at": "2026-12-15T15:02:48.866Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-16-been-meaning-film",
