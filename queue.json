@@ -5592,7 +5592,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-15T16:00:00Z",
     "caption": "A Lappy in four words. Which one did yours skip?\n\nIntelligent, brave, calm and faithful. Ours manage at least three of them most days.\n\nTell us which word your Lappy missed.\n.\n.\n#FinnishLapphund #DogBreeds #finsklapphund #LappyLove #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261215-01-v2.jpg",
@@ -5604,8 +5604,9 @@
     ],
     "hook": "which-one-are-you",
     "attempts": 1,
-    "error": "Timeout",
-    "next_try": "2026-12-15T16:17:00.797Z"
+    "media_id": "17936539890163203",
+    "published_at": "2026-12-15T16:23:06.292Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-16-carousel",
