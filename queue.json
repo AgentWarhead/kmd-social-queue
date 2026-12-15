@@ -5602,7 +5602,10 @@
       "images/ld-20261215-05.jpg",
       "images/ld-20261215-06.jpg"
     ],
-    "hook": "which-one-are-you"
+    "hook": "which-one-are-you",
+    "attempts": 1,
+    "error": "Timeout",
+    "next_try": "2026-12-15T16:17:00.797Z"
   },
   {
     "id": "ld-2026-12-16-carousel",
