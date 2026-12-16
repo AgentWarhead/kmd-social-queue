@@ -6102,9 +6102,12 @@
     "video": "media/kl-2026-12-16-main-street-reel.mp4",
     "cover": "media/kl-2026-12-16-main-street-reel-cover.jpg",
     "caption": "Every business that gets a day in the window on The Kootenay List keeps a storefront on Main Street.\n\nI built Main Street as one long page with a storefront for each of them, newest first. Each one shows the town, the day it had the window and a few lines in the owner's own words. Scroll it and you'll pass a jiu-jitsu gym in Creston, a timber home builder in Meadow Creek and a window cleaner in Castlegar.\n\nOwn a Kootenay business? Claim your listing, add your own words and a photo or logo, and you join the line.\n\nWalk it at kootenaylist.ca/main-street\n\n#kootenaylist #creston #supportlocal #smallbusinessbc #hometownpride",
-    "status": "pending",
+    "status": "published",
     "hook": "named local thing",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "17973587004219013",
+    "published_at": "2026-12-16T17:02:45.131Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-17-your-hours",
@@ -6227,9 +6230,12 @@
       "media/ks-2026-12-16-only-in-the-kootenays-04.jpg"
     ],
     "caption": "Only in the Kootenays, No. 1: three things on this week that I can't picture anywhere else.\n\nOn Sunday at 3 pm, the 6th Annual Santa Bicycle Ride meets at Nelson Brewing Company. On Thursday at 6 pm, Casey's Community House in Creston holds a holiday art event called Christmas Donkey. And on Sunday from 4:30 to 8 pm, The Vallican Whole hosts its Solstice Community Potluck, free.\n\nA Santa bicycle ride, a Christmas Donkey and a solstice potluck in the Slocan Valley. Every Wednesday I'll pick three more.\n\nWhich one are you going to?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #nelsonbc #crestonbc #slocanvalley",
-    "status": "pending",
+    "status": "published",
     "hook": "named local thing",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18106250666671136",
+    "published_at": "2026-12-16T17:03:37.330Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-17-weekend-of-lights-reel",
