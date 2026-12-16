@@ -5350,9 +5350,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-16T15:30:00Z",
     "caption": "Membership is free, and it takes about a minute.\n\nThis short film shows the way on gsuw.org, from the first page to the moment your name joins the circle.\n\nBeing a member simply means you are part of what we are building together: gatherings, music and kindness, here in the valley.\n\nIf you would like to join us, we would be delighted to have you.\n\nIf our films speak to you, follow along for more.\n\nMembership is through the link in our bio.\n\n#GlobalSymphonyForAUnitedWorld #SlocanValley #Kootenays #CommunityArts #Belonging",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "video": "media/gsuw-2026-12-16-become-a-member.mp4"
+    "video": "media/gsuw-2026-12-16-become-a-member.mp4",
+    "media_id": "18122572853047520",
+    "published_at": "2026-12-16T15:32:36.696Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-17-a-few-days-left",
