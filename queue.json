@@ -5823,10 +5823,15 @@
     "id": "2026-12-17-motion-winter-spring",
     "publish_at": "2026-12-17T15:00:00Z",
     "caption": "Winter's slow. Spring isn't. Build the website now.\n\nRight now the phone is quiet for a lot of you. That makes it the best time for me to build your site, so it's already working when the spring calls start. A Trailhead typically goes live in two to three weeks.\n\nThe Winter Build ends Saturday, December 19. Kootenay businesses get the Trailhead for $1,500 + GST, $500 off, or $375 to start and 12 monthly payments of $106 ($1,647 total). Trailhead Plus is $2,400 + GST, $800 off, or $600 to start and 12 monthly payments of $170 ($2,640 total).\n\nkootenaymade.ca/winter\n\n#KootenayBC #KootenayBusiness #SmallBusinessTips #MotionDesign #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "contrast-pair",
     "video": "media/motion-winter-spring-20261217.mp4",
-    "cover": "media/motion-winter-spring-20261217-cover.jpg"
+    "cover": "media/motion-winter-spring-20261217-cover.jpg",
+    "media_id": "18163904485511357",
+    "published_at": "2026-12-17T15:03:25.753Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1878272673376397",
+    "fb_posted_at": "2026-12-17T15:03:32.174Z"
   },
   {
     "id": "2026-12-18-winter-monthly-path",
@@ -5988,9 +5993,12 @@
     "publish_at": "2026-12-17T15:00:00Z",
     "image": "media/kh-2026-12-17-four-likes.jpg",
     "caption": "You posted on Facebook that you need help. Four likes. No volunteers.\n\nIt's not that nobody cares. Your post reached the people who already follow you, and most of them are already helping.\n\nThe people you need are the ones who've never heard of your group. They're searching by town and by the kind of thing they'd like to do.\n\nPut your role where they're looking. Posting on Kootenay Helpers is free and takes about five minutes. New roles also go out in a Sunday email to people nearby.\n\nKnow a group in this spot? Send it to them.\n\nkootenayhelpers.ca/post-a-role\n\n#kootenays #nonprofit #volunteerrecruitment #communitygroups #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "18089973209707667",
+    "published_at": "2026-12-17T15:03:41.517Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-18-teen-volunteer-hours",
