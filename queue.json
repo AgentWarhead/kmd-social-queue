@@ -5638,7 +5638,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-17T16:00:00Z",
     "caption": "Finnish for Lappy owners: three words your dog already knows.\n\nLumi is snow. Poro is reindeer. Suomenlapinkoira is the dog on your sofa. That is the whole first lesson.\n\nFinnish speakers, what word should we teach next?\n.\n.\n#FinnishLapphund #LearnFinnish #suomenlapinkoira #lapinkoira #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261217-01.jpg",
@@ -5646,7 +5646,10 @@
       "images/ld-20261217-03.jpg",
       "images/ld-20261217-04.jpg"
     ],
-    "hook": "nobody-tells-you"
+    "hook": "nobody-tells-you",
+    "media_id": "17961542322449613",
+    "published_at": "2026-12-17T16:02:18.348Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-18-carousel",
