@@ -5362,9 +5362,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-17T15:30:00Z",
     "caption": "A few days left.\n\nUntil Sunday, December 20, every print is 20% off, and both of our books are 15% off.\n\nKokanee Park, a work by Frantisek, layers bark, moss and soft light from a forest close to home.\n\nFor someone who loves the quiet of the woods, it is a gift that stays.\n\nEvery print is on gsuw.org.\n\n#HolidayGifts #KokaneePark #Kootenays #CanadianArtist #GiftsWithMeaning",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-17-a-few-days-left.jpg"
+    "image": "media/gsuw-2026-12-17-a-few-days-left.jpg",
+    "media_id": "18137065180706139",
+    "published_at": "2026-12-17T15:32:16.732Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-18-a-gift-in-their-name",
