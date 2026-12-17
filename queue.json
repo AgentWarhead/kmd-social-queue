@@ -6129,9 +6129,12 @@
     "publish_at": "2026-12-17T17:00:00Z",
     "image": "media/kl-2026-12-17-your-hours.jpg",
     "caption": "The week before Christmas, people look a business up before they drive over. Are your hours on your listing?\n\nWhen you claim your listing on The Kootenay List, you can add your weekly hours, and the listing shows them the way you filed them. Sparwood Cleaning Services did, so anyone checking can see when they work on weekdays and on weekends.\n\nClaiming is free and takes a few minutes. While you're there, you can add your own words, photos and a link to book.\n\nClaim yours at kootenaylist.ca/claim\n\n#kootenaylist #sparwood #shopsmall #smallbusinessowner #localbusiness",
-    "status": "pending",
+    "status": "published",
     "hook": "question with stakes",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18137780032706380",
+    "published_at": "2026-12-17T17:01:47.165Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-18-business-licence",
@@ -6258,9 +6261,12 @@
     "video": "media/ks-2026-12-17-weekend-of-lights-reel.mp4",
     "cover": "media/ks-2026-12-17-weekend-of-lights-reel-cover.jpg",
     "caption": "One weekend, four towns, from Fort Steele to Nelson.\n\nAlight The Fort runs Friday to Sunday, 2 pm to 8 pm, at Fort Steele Heritage Town. On Friday, the Salmo Outdoor Christmas MarketFest is on 4th Street from 4 to 7 pm. Saturday brings the Baynes Lake Community Christmas Parade. Then on Sunday at 6 pm, the Nelson Lighted Boat Parade is at the Nelson City Pier.\n\nPick a town, bring a toque, and tag who's coming with you.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #christmaslights #fortsteele #salmobc #nelsonbc",
-    "status": "pending",
+    "status": "published",
     "hook": "dated moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "17992972449086174",
+    "published_at": "2026-12-17T17:02:25.806Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-18-pick-your-friday",
