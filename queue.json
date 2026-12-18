@@ -5843,7 +5843,7 @@
     "id": "2026-12-18-winter-monthly-path",
     "publish_at": "2026-12-18T15:00:00Z",
     "caption": "Nobody tells you a website can be paid over a year.\n\nHere is every number on the Trailhead path, start to finish. The price comes first: $1,500 + GST until December 19, which is $500 off for Kootenay businesses. You sign with $375, a quarter of it. A month later the first of 12 card payments of $106 comes out, and the twelfth brings it to $1,647 all in. There are no credit checks.\n\nTrailhead Plus follows the same steps: $2,400 + GST, $800 off, or $600 to start and 12 monthly payments of $170 ($2,640 total).\n\nYour name is on the domain the whole way through.\n\nTwo days left.\n\nkootenaymade.ca/winter\n\n#Kootenays #KootenayBusiness #SmallBusinessOwner #WebsiteDesign #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "nobody-tells-you",
     "images": [
       "images/winter-monthly-path-20261218-01.jpg",
@@ -5852,7 +5852,12 @@
       "images/winter-monthly-path-20261218-04.jpg",
       "images/winter-monthly-path-20261218-05.jpg",
       "images/winter-monthly-path-20261218-06.jpg"
-    ]
+    ],
+    "media_id": "18407146027203217",
+    "published_at": "2026-12-18T15:03:30.547Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122138180870844963",
+    "fb_posted_at": "2026-12-18T15:03:47.919Z"
   },
   {
     "id": "2026-12-19-winter-last-day",
@@ -6012,9 +6017,12 @@
     "publish_at": "2026-12-18T15:00:00Z",
     "image": "media/kh-2026-12-18-teen-volunteer-hours.jpg",
     "caption": "Your teenager needs volunteer hours and has no idea where to start.\n\nBC students need 30 hours of work or volunteer experience to graduate. A lot of roles only take adults, which makes it harder than it should be.\n\nSome take 14 and up. The Invermere Health Care Auxiliary's thrift store does. Nelson Soccer has junior coaching for ages 14 to 18. Snow Angels in Cranbrook does too.\n\nThere's a page on Kootenay Helpers that gathers the roles open to teens, with what each one asks for.\n\nSave this for the next \"Mom, I need hours\" conversation.\n\nkootenayhelpers.ca/teens\n\n#kootenays #bcgrad #teenvolunteer #invermere #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "18115554089630820",
+    "published_at": "2026-12-18T15:04:05.009Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-19-two-board-seats",
