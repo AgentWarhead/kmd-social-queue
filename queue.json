@@ -5659,7 +5659,7 @@
     "account": "lapphund",
     "publish_at": "2026-12-18T16:00:00Z",
     "caption": "Which coat is yours?\n\nBlack and tan, wolf sable, cream, brown and tan, solid brown, sable, domino or black. The shop is sorted by coat, so you can go straight to the designs drawn in yours.\n\nFind your coat at lapphunddesigns.com\n.\n.\n#FinnishLapphund #DogMomGifts #finsklapphund #LapphundLove #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "images": [
       "images/ld-20261218-01.jpg",
@@ -5673,7 +5673,10 @@
       "images/ld-20261218-09.jpg"
     ],
     "ai": true,
-    "hook": "which-one-are-you"
+    "hook": "which-one-are-you",
+    "media_id": "18654416242001983",
+    "published_at": "2026-12-18T16:04:44.343Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "ld-2026-12-19-reel",
