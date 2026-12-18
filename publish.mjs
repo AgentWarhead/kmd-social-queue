@@ -180,15 +180,22 @@ async function liveFbTwin(entry) {
 // caption for both, so Facebook gets it with every tag after the first two taken out. A line left holding
 // nothing but removed tags goes with them, spacing closes where a tag left, and a caption with two tags or
 // fewer goes out exactly as written. A tag is a # at the start of a word, so a link's #anchor stays.
+// The account's own brand tag (#KootenayMade and the like, read from ACCOUNTS) is kept first, so a brand
+// tag that sits last is never the one dropped; the first topic tags fill what is left (chair, 2026-12-17).
 const FB_MAX_TAGS = 2;
 const TAG = /(?<!\S)#[\p{L}\p{N}_]+/gu;
+const BRAND_TAGS = new Set(Object.values(ACCOUNTS).flatMap((a) => a.markers).filter((m) => m.startsWith("#")).map((m) => m.toLowerCase()));
 function facebookCaption(caption) {
   const text = String(caption || "");
-  if ((text.match(TAG) || []).length <= FB_MAX_TAGS) return text;
-  let seen = 0;
+  const tags = text.match(TAG) || [];
+  if (tags.length <= FB_MAX_TAGS) return text;
+  const keep = new Set();
+  tags.forEach((t, i) => { if (keep.size < FB_MAX_TAGS && BRAND_TAGS.has(t.toLowerCase())) keep.add(i); });
+  tags.forEach((t, i) => { if (keep.size < FB_MAX_TAGS && !BRAND_TAGS.has(t.toLowerCase())) keep.add(i); });
+  let seen = -1;
   const lines = text.split("\n").flatMap((line) => {
     let cut = false;
-    const kept = line.replace(TAG, (tag) => (++seen <= FB_MAX_TAGS ? tag : ((cut = true), "")));
+    const kept = line.replace(TAG, (tag) => (keep.has(++seen) ? tag : ((cut = true), "")));
     if (!cut) return [line];
     const tidy = kept.replace(/[ \t]{2,}/g, " ").replace(/[ \t]+([.,!?;:])/g, "$1").trim();
     return tidy ? [tidy] : [];

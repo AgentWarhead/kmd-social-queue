@@ -426,7 +426,7 @@ const CASES = [
   // Facebook takes 0 to 2 hashtags, Instagram takes the five (kmd-social, 2026-12-17). The queue holds one
   // caption, so the publisher trims it for Facebook only. Read from the calls that went out on each side.
   {
-    name: "a five-tag caption goes to instagram with 5 tags and to facebook with the first 2",
+    name: "a five-tag caption goes to instagram with 5 tags and to facebook with the brand tag and the first topic tag",
     queue: [{ id: "tags5", publish_at: hoursAgo(1), image: "x.jpg", status: "pending",
               caption: "Built in Nelson.\n\nkootenaymade.ca\n\n#Kootenays #NelsonBC #ShopLocalBC #WebDesign #KootenayMade" }],
     expect: 1, exit: 0,
@@ -436,7 +436,7 @@ const CASES = [
       const n = (s) => (s.match(/#\w+/g) || []).length;
       if (ig.length !== 1 || n(ig[0]) !== 5) return `instagram got ${JSON.stringify(ig)}`;
       if (fb.length !== 1 || n(fb[0]) !== 2) return `facebook got ${JSON.stringify(fb)}`;
-      if (fb[0] !== "Built in Nelson.\n\nkootenaymade.ca\n\n#Kootenays #NelsonBC") return `facebook text not clean: ${JSON.stringify(fb[0])}`;
+      if (fb[0] !== "Built in Nelson.\n\nkootenaymade.ca\n\n#Kootenays #KootenayMade") return `facebook text not clean: ${JSON.stringify(fb[0])}`;
       return true;
     },
   },
@@ -449,7 +449,7 @@ const CASES = [
       const fb = (out.match(/^FBTEXT .*$/gm) || []).map((l) => JSON.parse(l.slice(7)));
       const ig = (out.match(/^IGTEXT .*$/gm) || []).map((l) => JSON.parse(l.slice(7)));
       if (ig.length !== 1 || (ig[0].match(/#\w+/g) || []).length !== 5) return `instagram got ${JSON.stringify(ig)}`;
-      return (fb.length === 1 && fb[0] === "Two #Kootenays words #NelsonBC here.\n\nLast line.") ? true : `facebook got ${JSON.stringify(fb)}`;
+      return (fb.length === 1 && fb[0] === "Two #Kootenays words here.\n\nLast line.\n#KootenayMade") ? true : `facebook got ${JSON.stringify(fb)}`;
     },
   },
   {
@@ -465,7 +465,7 @@ const CASES = [
     name: "a five-tag post already live on facebook in its trimmed form is adopted, not posted twice",
     queue: [{ id: "twin5", publish_at: hoursAgo(1), image: "x.jpg", status: "published", published_at: minsAgo(50), media_id: "IG_X",
               caption: "Twin. #Kootenays #NelsonBC #ShopLocalBC #WebDesign #KootenayMade" }],
-    env: { LIVE_FB: JSON.stringify([{ id: "LIVE_FB_5", message: "Twin. #Kootenays #NelsonBC", created_time: minsAgo(50) }]) },
+    env: { LIVE_FB: JSON.stringify([{ id: "LIVE_FB_5", message: "Twin. #Kootenays #KootenayMade", created_time: minsAgo(50) }]) },
     expect: 1, exit: 0,
     check: (q, out) => (!/FBCALL/.test(out) && q[0].fb_post_id === "LIVE_FB_5") ? true : `posted again or not adopted: ${JSON.stringify(q[0])}`,
   },
