@@ -171,8 +171,29 @@ async function liveFbTwin(entry) {
   const res = await fetch(`${API}/${FB_PAGE_ID}/published_posts?fields=id,message,created_time&limit=25&access_token=${token}`);
   const json = await res.json();
   if (json.error) throw new Error(`live check could not read the page: ${json.error.message}`);
-  const want = sameText(entry.caption);
-  return (json.data || []).find(p => sameText(p.message) === want && new Date(p.created_time).getTime() >= sinceSlot(entry)) || null;
+  // The page shows the trimmed caption; a post made before the trim shows the full one. Either is a twin.
+  const want = new Set([sameText(facebookCaption(entry.caption)), sameText(entry.caption)]);
+  return (json.data || []).find(p => want.has(sameText(p.message)) && new Date(p.created_time).getTime() >= sinceSlot(entry)) || null;
+}
+
+// Facebook takes 0 to 2 hashtags; Instagram keeps its five (kmd-social, 2026-12-17). The queue holds one
+// caption for both, so Facebook gets it with every tag after the first two taken out. A line left holding
+// nothing but removed tags goes with them, spacing closes where a tag left, and a caption with two tags or
+// fewer goes out exactly as written. A tag is a # at the start of a word, so a link's #anchor stays.
+const FB_MAX_TAGS = 2;
+const TAG = /(?<!\S)#[\p{L}\p{N}_]+/gu;
+function facebookCaption(caption) {
+  const text = String(caption || "");
+  if ((text.match(TAG) || []).length <= FB_MAX_TAGS) return text;
+  let seen = 0;
+  const lines = text.split("\n").flatMap((line) => {
+    let cut = false;
+    const kept = line.replace(TAG, (tag) => (++seen <= FB_MAX_TAGS ? tag : ((cut = true), "")));
+    if (!cut) return [line];
+    const tidy = kept.replace(/[ \t]{2,}/g, " ").replace(/[ \t]+([.,!?;:])/g, "$1").trim();
+    return tidy ? [tidy] : [];
+  });
+  return lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();
 }
 
 async function fbPost(path, params) {
@@ -218,7 +239,7 @@ async function publishToFacebook(entry) {
   if (entry.video) {
     const r = await fbPost(`${FB_PAGE_ID}/videos`, {
       file_url: RAW + entry.video,
-      description: entry.caption,
+      description: facebookCaption(entry.caption),
     });
     await labelFacebookAi(entry, r.post_id || r.id);
     return r.id;
@@ -230,13 +251,13 @@ async function publishToFacebook(entry) {
       ids.push(r.id);
     }
     const r = await fbPost(`${FB_PAGE_ID}/feed`, {
-      message: entry.caption,
+      message: facebookCaption(entry.caption),
       ...Object.fromEntries(ids.map((id, i) => [`attached_media[${i}]`, JSON.stringify({ media_fbid: id })])),
     });
     await labelFacebookAi(entry, r.id);
     return r.id;
   }
-  const r = await fbPost(`${FB_PAGE_ID}/photos`, { url: RAW + entry.image, caption: entry.caption });
+  const r = await fbPost(`${FB_PAGE_ID}/photos`, { url: RAW + entry.image, caption: facebookCaption(entry.caption) });
   await labelFacebookAi(entry, r.post_id || r.id);
   return r.id;
 }

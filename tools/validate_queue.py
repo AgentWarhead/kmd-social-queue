@@ -12,6 +12,8 @@ mechanical checks a stamped slate must already have passed.
 
 Exits 1 with named failures; prints PASS with counts otherwise.
 """
+import difflib
+import hashlib
 import io
 import json
 import os
@@ -144,6 +146,9 @@ for e in pending:
                 fails.append('%s: WRONG ACCOUNT RISK, %s' % (eid, why))
     if account != 'kmd' and not e.get('fb_skipped'):
         fails.append('%s: a %s post must carry fb_skipped, or the publisher would try KMD facebook' % (eid, account))
+    # Five tags is Instagram's law. Facebook takes 0 to 2 (kmd-social, 2026-12-17), but an entry holds one
+    # caption for both platforms, so the gate keeps 5 here and publish.mjs (facebookCaption) cuts every tag
+    # after the second before the caption goes to Facebook. Write five; Facebook gets the first two.
     tags = re.findall(r'#\w+', cap)
     if e.get('story'):
         pass   # a story sends no caption: its caption is only the label the brand gate reads, so no tag law
@@ -183,6 +188,50 @@ for account in BRANDS:
     days = [pacific_date(e['publish_at']) for e in mine if pacific_date(e['publish_at']) >= first]
     fails.extend(cadence_problems(account, days))
 
+# The dupe sweep (kmd-social, the freshness engine, law 5), over the pending posts this gate already reads.
+# Byte-identical media across two posts fails: the same file under a new name is still the same picture.
+# Caption pairs on one account above half alike, hashtags set aside, are a warning for a human to read,
+# because two posts in a series can share a frame on purpose. Stories are left out of both: a story's
+# caption is only a label and its picture often repeats the feed post it points to.
+DUPE_CAPTION_RATIO = 0.5
+seen_media = {}
+for e in pending:
+    if e.get('story'):
+        continue
+    files = (e.get('images') or ([e['image']] if e.get('image') else []) or ([e['video']] if e.get('video') else [])) \
+        + ([e['cover']] if e.get('cover') else [])
+    for m in dict.fromkeys(files):
+        path = os.path.join(ROOT, m)
+        if not os.path.isfile(path):
+            continue   # already failed above as missing
+        h = hashlib.sha256()
+        with open(path, 'rb') as fh:
+            for block in iter(lambda: fh.read(1 << 20), b''):
+                h.update(block)
+        digest = h.hexdigest()
+        first = seen_media.setdefault(digest, (e.get('id'), m))
+        if first[0] != e.get('id'):
+            fails.append('%s: media is byte-identical to %s in %s (dupe sweep): %s'
+                         % (e.get('id'), first[1], first[0], m))
+
+
+def caption_words(text):
+    return re.sub(r'#\w+', ' ', text).lower().split()
+
+
+near_dupes = []
+feed = [e for e in pending if not e.get('story')]
+for i, a in enumerate(feed):
+    for b in feed[i + 1:]:
+        if a.get('account', 'kmd') != b.get('account', 'kmd'):
+            continue
+        wa, wb = caption_words(a.get('caption', '')), caption_words(b.get('caption', ''))
+        if not wa or not wb:
+            continue
+        ratio = difflib.SequenceMatcher(None, wa, wb, autojunk=False).ratio()
+        if ratio > DUPE_CAPTION_RATIO:
+            near_dupes.append((ratio, a.get('id'), b.get('id'), a.get('account', 'kmd')))
+
 for e in missed:
     fails.append('%s: status "missed", the publisher gave up after %d attempts (%s). '
                  'Re-date it, rewrite it, or set status "cancelled".'
@@ -210,6 +259,10 @@ for a, b in tight:
 if no_cover:
     print('WARNING: %d pending reel(s) with no "cover", Instagram will use the first frame: %s'
           % (len(no_cover), ', '.join(no_cover)))
+
+for ratio, a, b, account in sorted(near_dupes, reverse=True):
+    print('WARNING: %s and %s (%s) captions are %d%% alike without hashtags, over the dupe sweep\'s 50%% (read both)'
+          % (a, b, account, round(ratio * 100)))
 
 per = ', '.join('%s %d' % (a, sum(1 for e in pending if e.get('account', 'kmd') == a)) for a in BRANDS)
 locks = ', '.join('%s %s' % (a, b['posts_per_day'] or 'NO LOCK SET') for a, b in BRANDS.items())

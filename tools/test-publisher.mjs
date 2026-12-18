@@ -27,6 +27,9 @@ globalThis.fetch = async (url, opts) => {
   const u = String(url);
   if (opts && opts.method === "POST" && u.includes("/media")) { const parts = u.split("?")[0].split("/"); console.log("IGACCOUNT " + parts[parts.length - 2]); if (!u.includes("/media_publish")) globalThis.lastIg = parts[parts.length - 2]; }
   if (opts && opts.method === "POST" && ["/photos", "/videos", "/feed"].some((s) => u.includes(s))) console.log("FBCALL " + u);
+  // The words each platform received, so the caption cases read what actually went out.
+  if (opts && opts.method === "POST" && ["/photos", "/videos", "/feed"].some((s) => u.includes(s))) { const b = new URLSearchParams(String(opts.body)); const t = b.get("caption") ?? b.get("message") ?? b.get("description"); if (t !== null) console.log("FBTEXT " + JSON.stringify(t)); }
+  if (opts && opts.method === "POST" && u.includes("/media") && !u.includes("/media_publish")) { const b = new URLSearchParams(String(opts.body)); if (b.has("caption")) console.log("IGTEXT " + JSON.stringify(b.get("caption"))); }
   if (opts && opts.method === "POST" && u.includes("/media") && !u.includes("/media_publish")) { const b = new URLSearchParams(String(opts.body)); const mt = b.get("media_type"); if (mt) console.log("MEDIATYPE " + mt); if (b.has("cover_url")) console.log("COVERURL " + b.get("cover_url")); }
   if (opts && opts.method === "POST" && u.includes("/media") && !u.includes("/media_publish") && String(opts.body).includes("is_ai_generated=true")) console.log("AIFLAG " + (new URLSearchParams(String(opts.body)).get("media_type") || "IMAGE"));
   if (opts && opts.method === "POST" && u.includes("/v27.0/")) {
@@ -420,6 +423,52 @@ const CASES = [
     env: { LIVE_BOOM: "1" }, expect: 0, exit: 0,
     check: (q, out) => (!/IGACCOUNT/.test(out) && q[0].status === "pending" && q[0].next_try) ? true : `posted or dropped: ${JSON.stringify(q[0])}`,
   },
+  // Facebook takes 0 to 2 hashtags, Instagram takes the five (kmd-social, 2026-12-17). The queue holds one
+  // caption, so the publisher trims it for Facebook only. Read from the calls that went out on each side.
+  {
+    name: "a five-tag caption goes to instagram with 5 tags and to facebook with the first 2",
+    queue: [{ id: "tags5", publish_at: hoursAgo(1), image: "x.jpg", status: "pending",
+              caption: "Built in Nelson.\n\nkootenaymade.ca\n\n#Kootenays #NelsonBC #ShopLocalBC #WebDesign #KootenayMade" }],
+    expect: 1, exit: 0,
+    check: (q, out) => {
+      const texts = (tag) => (out.match(new RegExp(`^${tag} .*$`, "gm")) || []).map((l) => JSON.parse(l.slice(tag.length + 1)));
+      const ig = texts("IGTEXT"), fb = texts("FBTEXT");
+      const n = (s) => (s.match(/#\w+/g) || []).length;
+      if (ig.length !== 1 || n(ig[0]) !== 5) return `instagram got ${JSON.stringify(ig)}`;
+      if (fb.length !== 1 || n(fb[0]) !== 2) return `facebook got ${JSON.stringify(fb)}`;
+      if (fb[0] !== "Built in Nelson.\n\nkootenaymade.ca\n\n#Kootenays #NelsonBC") return `facebook text not clean: ${JSON.stringify(fb[0])}`;
+      return true;
+    },
+  },
+  {
+    name: "tags on their own lines leave no blank lines behind on facebook",
+    queue: [{ id: "tagslines", publish_at: hoursAgo(1), images: ["x.jpg", "y.jpg"], status: "pending",
+              caption: "Two #Kootenays words #NelsonBC here.\n#ShopLocalBC\n#WebDesign\n\nLast line.\n#KootenayMade" }],
+    expect: 1, exit: 0,
+    check: (q, out) => {
+      const fb = (out.match(/^FBTEXT .*$/gm) || []).map((l) => JSON.parse(l.slice(7)));
+      const ig = (out.match(/^IGTEXT .*$/gm) || []).map((l) => JSON.parse(l.slice(7)));
+      if (ig.length !== 1 || (ig[0].match(/#\w+/g) || []).length !== 5) return `instagram got ${JSON.stringify(ig)}`;
+      return (fb.length === 1 && fb[0] === "Two #Kootenays words #NelsonBC here.\n\nLast line.") ? true : `facebook got ${JSON.stringify(fb)}`;
+    },
+  },
+  {
+    name: "a caption with two tags or fewer reaches facebook unchanged",
+    queue: [{ id: "tags2", publish_at: hoursAgo(1), video: "media/r.mp4", status: "pending", caption: "Short one.  Kept as written.\n\n#Kootenays #KootenayMade" }],
+    expect: 1, exit: 0,
+    check: (q, out) => {
+      const fb = (out.match(/^FBTEXT .*$/gm) || []).map((l) => JSON.parse(l.slice(7)));
+      return (fb.length === 1 && fb[0] === "Short one.  Kept as written.\n\n#Kootenays #KootenayMade") ? true : `facebook got ${JSON.stringify(fb)}`;
+    },
+  },
+  {
+    name: "a five-tag post already live on facebook in its trimmed form is adopted, not posted twice",
+    queue: [{ id: "twin5", publish_at: hoursAgo(1), image: "x.jpg", status: "published", published_at: minsAgo(50), media_id: "IG_X",
+              caption: "Twin. #Kootenays #NelsonBC #ShopLocalBC #WebDesign #KootenayMade" }],
+    env: { LIVE_FB: JSON.stringify([{ id: "LIVE_FB_5", message: "Twin. #Kootenays #NelsonBC", created_time: minsAgo(50) }]) },
+    expect: 1, exit: 0,
+    check: (q, out) => (!/FBCALL/.test(out) && q[0].fb_post_id === "LIVE_FB_5") ? true : `posted again or not adopted: ${JSON.stringify(q[0])}`,
+  },
   // The late alarm (2026-11-18): a post 20 minutes past its slot turns the run red once, and only once.
   { name: "a late post turns the run red once", lateAlarm: true, queue: [failing({ overdue: 1 })], expect: 0, exit: 1,
     check: (q) => byId(q, "bad").late_alarmed === true || "late_alarmed was not set" },
@@ -469,11 +518,37 @@ const reelWith = (cover) => [{
   video: "media/fullcoverage-20261005.mp4", cover,
   caption: "c kootenaymade.ca #Kootenays #ShopLocalBC #ContractorLife #WebDesign #KootenayMade",
 }];
+// A KMD feed post on a January day for the dupe sweep cases, with the five tags the gate asks for.
+const post = (id, day, image, words, tags = "#Kootenays #ShopLocalBC") => ({
+  id, publish_at: `2027-01-${day}T16:00:00Z`, status: "pending", image,
+  caption: `${words}\n\nkootenaymade.ca\n\n${tags} #SmallBusiness #WebDesign #KootenayMade`,
+});
+const DUPE_DIR = mkdtempSync(path.join(tmpdir(), "kmddupe-"));
+const DUPE_COPY = path.join(DUPE_DIR, "renamed-copy.jpg").replace(/\\/g, "/");
+copyFileSync(path.join(ROOT, "images", "ask-post-20260812.jpg"), DUPE_COPY);
 const VALIDATOR_CASES = [
   { name: "validator: a missing cover file fails the gate", queue: reelWith("media/no-such-cover.jpg"), exit: 1,
     check: (out) => /vc: cover file missing: media\/no-such-cover\.jpg/.test(out) ? true : "no cover-missing failure named" },
   { name: "validator: the stamped cover passes the gate, served 200", queue: reelWith("media/builthere-scotties-20261029-cover.jpg"), exit: 0,
     check: (out) => (/^PASS/m.test(out) && !/cover/.test(out)) ? true : "cover check fired on a real cover" },
+  // The dupe sweep (2026-12-17). The planted copy is a real image saved under a new name, so only the hash can
+  // catch it; the second post using a different real image is the control that proves the hash reads content.
+  { name: "validator: the same picture under a new name fails the dupe sweep",
+    queue: [post("d1", 15, "images/ask-post-20260812.jpg", "One picture."), post("d2", 16, DUPE_COPY, "Another post.")], exit: 1,
+    check: (out) => /d2: media is byte-identical to images\/ask-post-20260812\.jpg in d1 \(dupe sweep\)/.test(out) ? true : "no dupe failure named" },
+  { name: "validator: two different pictures pass the dupe sweep",
+    queue: [post("d1", 15, "images/ask-post-20260812.jpg", "One picture."), post("d2", 16, "images/ask-post-20260819.jpg", "Another post.")], exit: 0,
+    check: (out) => (/^PASS/m.test(out) && !/dupe sweep|alike/.test(out)) ? true : "the sweep fired on two different pictures" },
+  // Captions above half alike, hashtags set aside, are a warning: the near copy is the red control, two
+  // unrelated captions the green one.
+  { name: "validator: a near-duplicate caption is named",
+    queue: [post("c1", 15, "images/ask-post-20260812.jpg", "Winter is slow for most trades in the Kootenays, so it is the month to get your website fixed before spring.", "#Nelson #Trades"),
+            post("c2", 16, "images/ask-post-20260819.jpg", "Winter is slow for most trades around the Kootenays, so this is the month to get the website fixed before the spring rush.", "#Trail #Builders")], exit: 0,
+    check: (out) => /WARNING: c1 and c2 \(kmd\) captions are \d+% alike/.test(out) ? true : "no near-duplicate warning" },
+  { name: "validator: two unrelated captions raise no near-duplicate warning",
+    queue: [post("c1", 15, "images/ask-post-20260812.jpg", "Winter is slow for most trades in the Kootenays, so it is the month to get your website fixed before spring."),
+            post("c2", 16, "images/ask-post-20260819.jpg", "A bakery in Rossland asked why their hours were wrong on Google. Here is the ten minute fix.")], exit: 0,
+    check: (out) => (/^PASS/m.test(out) && !/alike/.test(out)) ? true : "a warning fired on unrelated captions" },
 ];
 for (const c of VALIDATOR_CASES) {
   const dir = mkdtempSync(path.join(tmpdir(), "kmdval-"));
@@ -497,6 +572,7 @@ for (const c of VALIDATOR_CASES) {
   }
 }
 
+rmSync(DUPE_DIR, { recursive: true, force: true });
 const total = CASES.length + VALIDATOR_CASES.length;
 console.log(failed ? `\n${failed} of ${total} FAILED` : `\nPASS: ${total} cases`);
 process.exit(failed ? 1 : 0);
