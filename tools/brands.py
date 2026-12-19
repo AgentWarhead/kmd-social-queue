@@ -44,7 +44,8 @@ BRANDS = {
         'posts_per_day': [('2026-10-16', 1), (None, 2)],
         # Brett, 2026-12-04, one-day exemption for the real-order post: the real-order carousel takes the
         # morning slot and the Cabin plaid pillow post moves to the afternoon, so December 4 carries two.
-        'day_overrides': {'2026-12-04': 2},
+        # Brett, 2026-12-18: the launch trailer goes out as a second post on December 19.
+        'day_overrides': {'2026-12-04': 2, '2026-12-19': 2},
     },
     'list': {
         'name': 'The Kootenay List',
