@@ -5869,9 +5869,14 @@
     "id": "2026-12-19-winter-last-day",
     "publish_at": "2026-12-19T15:00:00Z",
     "caption": "Meant to get a website this winter? Today's the day.\n\nThe Winter Build ends tonight, December 19, at 11:59 pm. Until then, Kootenay businesses get the Trailhead for $1,500 + GST, $500 off, or $375 to start and 12 monthly payments of $106 ($1,647 total). Trailhead Plus is $2,400 + GST, $800 off, or $600 to start and 12 monthly payments of $170 ($2,640 total).\n\nWork starts when you sign. Tomorrow the prices go back to the usual rates, and the 10% neighbour rate on builds returns.\n\nkootenaymade.ca/winter\n\n#Kootenays #ShopLocal #FirstWebsite #SmallBusinessWebsite #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "if-you-x",
-    "image": "images/winter-last-day-20261219-01.jpg"
+    "image": "images/winter-last-day-20261219-01.jpg",
+    "media_id": "18002848691996431",
+    "published_at": "2026-12-19T15:02:06.074Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122138285282844963",
+    "fb_posted_at": "2026-12-19T15:02:11.778Z"
   },
   {
     "id": "2026-12-20-breather-five-winters",
@@ -6036,9 +6041,12 @@
     "publish_at": "2026-12-19T15:00:00Z",
     "image": "media/kh-2026-12-19-two-board-seats.jpg",
     "caption": "The AGM is coming and two board seats are still empty.\n\nSo the same people get asked to stay on one more year. They say yes, because somebody has to.\n\nHere's something I didn't expect when I built Kootenay Helpers. Board and committee seats are the biggest group of roles on it.\n\nIf your board needs a treasurer, a secretary or just fresh eyes, post the seat. It's free, and it takes about five minutes.\n\nkootenayhelpers.ca/post-a-role\n\n#kootenays #nonprofitboard #agm #volunteers #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "17882153697573350",
+    "published_at": "2026-12-19T15:02:20.674Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-20-hamper-drivers",
