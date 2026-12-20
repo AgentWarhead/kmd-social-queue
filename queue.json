@@ -5697,10 +5697,13 @@
     "account": "lapphund",
     "publish_at": "2026-12-20T16:00:00Z",
     "caption": "Your Lappy, Christmas card edition.\n\nSanta hats, antlers, tinsel they never agreed to. We want the outtakes as much as the good ones.\n\nPost your Lappy's Christmas photo in the comments.\n.\n.\n#FinnishLapphund #ChristmasDog #suomenlapinkoira #LappyChristmas #LapphundDesigns",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": true,
     "image": "images/ld-20261220.jpg",
-    "hook": "comment-a-word"
+    "hook": "comment-a-word",
+    "media_id": "18137423041705609",
+    "published_at": "2026-12-20T16:02:43.511Z",
+    "verified_account": "lapphunddesigns"
   },
   {
     "id": "2026-12-09-winter-firstsite",
