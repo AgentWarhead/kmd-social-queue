@@ -5885,7 +5885,7 @@
     "id": "2026-12-20-breather-five-winters",
     "publish_at": "2026-12-20T15:00:00Z",
     "caption": "Five Kootenay winters. Which one is yours?\n\n1. First chair, before the lift line builds.\n2. A walk on the lakeshore while the water steams in the cold.\n3. The woodstove, a coffee, and nowhere to be.\n4. Out with the plow before the town wakes up.\n5. A powder day, and a note on the shop door that says back at noon.\n\nThe sale is done and the week before Christmas is here. Whatever your winter looks like, I hope this one has a slow morning or two in it.\n\nWhich number are you?\n\n#Kootenays #KootenayLife #KootenayBusiness #WinterMornings #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "which-one-are-you",
     "images": [
       "images/breather-five-winters-20261220-01.jpg",
@@ -5894,7 +5894,12 @@
       "images/breather-five-winters-20261220-04.jpg",
       "images/breather-five-winters-20261220-05.jpg",
       "images/breather-five-winters-20261220-06.jpg"
-    ]
+    ],
+    "media_id": "18124977860591771",
+    "published_at": "2026-12-20T15:02:04.914Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1001276889744302_122138405216844963",
+    "fb_posted_at": "2026-12-20T15:02:19.593Z"
   },
   {
     "id": "2026-12-21-neighbour-rate-back",
@@ -6057,9 +6062,12 @@
     "publish_at": "2026-12-20T15:00:00Z",
     "image": "media/kh-2026-12-20-hamper-drivers.jpg",
     "caption": "Somebody drives the hamper over.\n\nThe Cranbrook Food Bank needs hamper delivery drivers. You take boxes to people's homes in the food bank's own vehicle, Monday, Wednesday or Friday afternoons from 1:00 to 2:30. You'll need to be able to lift 30 pounds.\n\nRather stay inside? They also need hands on Tuesday mornings, stocking shelves and building food boxes.\n\nThis is the month it matters most. An hour and a half is a real help.\n\nBoth are on Kootenay Helpers.\n\nkootenayhelpers.ca\n\n#cranbrook #foodbank #eastkootenay #volunteer #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "sweeping-claim"
+    "hook": "sweeping-claim",
+    "media_id": "18001394100118311",
+    "published_at": "2026-12-20T15:02:27.845Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-21-retired-in-june",
