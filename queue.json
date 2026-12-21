@@ -6202,12 +6202,13 @@
     "publish_at": "2026-12-21T17:00:00Z",
     "image": "media/kl-2026-12-21-bingo.jpg",
     "caption": "Shop-local Christmas bingo, Kootenay edition. How many squares can you get before the 25th?\n\nScreenshot the card, cross off every square you've done this week, and share it to your story. Coffee from a café in your town counts. So does the roast from the butcher, a growler from the brewery and a toy from a kids' shop.\n\nI made every square something you can find on The Kootenay List, so if you're stuck on one, look it up for your town.\n\nFive in a row and you're doing Christmas right.\n\nkootenaylist.ca/categories\n\n#kootenaylist #kootenaylife #shoplocalbc #shopsmall #communityfirst",
-    "status": "pending",
+    "status": "published",
     "hook": "game",
     "fb_skipped": "scheduled natively on The Kootenay List page",
     "attempts": 1,
-    "error": "The requested resource does not exist",
-    "next_try": "2026-12-21T17:16:43.094Z"
+    "media_id": "18183882007450429",
+    "published_at": "2026-12-21T17:21:54.183Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-22-starter-pack-reel",
