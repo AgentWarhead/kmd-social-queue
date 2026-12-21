@@ -5908,9 +5908,14 @@
     "id": "2026-12-21-neighbour-rate-back",
     "publish_at": "2026-12-21T15:00:00Z",
     "caption": "A first website for under $2,000, if you're in the Kootenays.\n\nThe Winter Build closed Saturday night. The neighbour rate stays. Every business from the Boundary across to the East Kootenay, the West Kootenay included, gets 10% off when I build its site, online shop or app, whatever the month.\n\nHere is what that comes to. The Trailhead is $1,800 for a neighbour, down from $2,000. Trailhead Plus is $2,880, the Engine $5,850 and the Storefront $4,950. Own It Monthly still works on top: the neighbour Trailhead is $450 today and 12 payments of $128 ($1,986 total). Plus GST.\n\nkootenaymade.ca/services/websites\n\n#Kootenays #ShopLocal #KootenayBusiness #FirstWebsite #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "under-price",
-    "image": "images/neighbour-rate-back-20261221-01.jpg"
+    "image": "images/neighbour-rate-back-20261221-01.jpg",
+    "media_id": "18084991589397266",
+    "published_at": "2026-12-21T15:02:01.949Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122138517092844963",
+    "fb_posted_at": "2026-12-21T15:02:09.160Z"
   },
   {
     "id": "2026-12-08-keep-winter-jobs",
@@ -6078,9 +6083,12 @@
     "publish_at": "2026-12-21T15:00:00Z",
     "image": "media/kh-2026-12-21-retired-in-june.jpg",
     "caption": "Retired in June. By October the days got long.\n\nNobody warns you about that part. The work stops, and so does the reason to be somewhere at ten on a Wednesday.\n\nA weekday shift fixes that. The Creston Valley Gleaners need help sorting and cleaning toys on Wednesdays, 10 to 2. The Columbia Valley Food Bank fills hampers Tuesdays and Thursdays. The Nelson Public Library asks for an hour and a half a week.\n\nThere's a page on Kootenay Helpers for people 50 and up, with daytime roles gathered in one place.\n\nRetired and volunteering? Tell me what you do.\n\n#kootenays #retirement #crestonbc #nelsonbc #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "pov"
+    "hook": "pov",
+    "media_id": "18185067316448643",
+    "published_at": "2026-12-21T15:02:23.216Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-22-adaptive-ski-instructors",
