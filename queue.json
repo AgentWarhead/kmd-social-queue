@@ -6204,7 +6204,10 @@
     "caption": "Shop-local Christmas bingo, Kootenay edition. How many squares can you get before the 25th?\n\nScreenshot the card, cross off every square you've done this week, and share it to your story. Coffee from a café in your town counts. So does the roast from the butcher, a growler from the brewery and a toy from a kids' shop.\n\nI made every square something you can find on The Kootenay List, so if you're stuck on one, look it up for your town.\n\nFive in a row and you're doing Christmas right.\n\nkootenaylist.ca/categories\n\n#kootenaylist #kootenaylife #shoplocalbc #shopsmall #communityfirst",
     "status": "pending",
     "hook": "game",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "attempts": 1,
+    "error": "The requested resource does not exist",
+    "next_try": "2026-12-21T17:16:43.094Z"
   },
   {
     "id": "kl-2026-12-22-starter-pack-reel",
@@ -6337,9 +6340,12 @@
     "publish_at": "2026-12-21T17:00:00Z",
     "image": "media/ks-2026-12-21-longest-night.jpg",
     "caption": "Monday is the longest night of the year, and there's something on from morning into the dark.\n\nIn Nelson, Solstice Story Time is at Chako Mika Mall from 2:30 to 3 pm. In Fauquier, the Winter Solstice Bonfire and Candle Making runs 4 to 6 pm at 806 Applegrove Road, and it's free. At Panorama Mountain Resort, Live Ice Carving goes from 9 am to 4 pm.\n\nIn Nelson the sun sets at 4:51 pm that day, after 8 hours and 9 minutes of daylight.\n\nWhich one are you going to?\n\nkootenayslate.ca\n\n#kootenayslate #wintersolstice #nelsonbc #fauquier #longestnight",
-    "status": "pending",
+    "status": "published",
     "hook": "dated moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "17933941692180898",
+    "published_at": "2026-12-21T17:01:58.828Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-22-santa-slopes-reel",
