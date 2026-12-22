@@ -6099,9 +6099,12 @@
     "publish_at": "2026-12-22T15:00:00Z",
     "image": "media/kh-2026-12-22-adaptive-ski-instructors.jpg",
     "caption": "Somebody spends their Sundays teaching someone else to ski.\n\nYou're on the hill every weekend anyway. This is a way to make it count for someone else.\n\nEast Kootenay Adaptive Snowsports in Kimberley teaches skiing and snowboarding to people with disabilities. They need instructors for eight Sundays each winter, and they train you first.\n\nYou need to be a skilled skier or snowboarder. After that it's patience, and liking being out there.\n\nIt's on Kootenay Helpers, linked straight to them.\n\nTag the friend who never misses a powder day.\n\nkootenayhelpers.ca\n\n#kimberleybc #eastkootenay #adaptiveskiing #volunteer #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "sweeping-claim"
+    "hook": "sweeping-claim",
+    "media_id": "18028191590949851",
+    "published_at": "2026-12-22T15:02:06.333Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kh-2026-12-23-same-six-film",
