@@ -6242,9 +6242,12 @@
     "publish_at": "2026-12-23T17:00:00Z",
     "image": "media/kl-2026-12-23-say-it-like-a-local.jpg",
     "caption": "Got cousins visiting from away? Test them on these before dinner.\n\nYmir, Yahk, Slocan, Nakusp and Riondel. Everybody from out of town takes a run at them.\n\nHere's how locals say them. WHY-mer, YAK, sloh-KAN, nuh-KUSP and REE-on-del.\n\nEach of these towns has its own page on The Kootenay List, with every business in town on it.\n\nWhich one trips up your relatives? Tell me in the comments.\n\nkootenaylist.ca/towns\n\n#kootenaylist #nakusp #kootenayliving #smalltownbc #localhistory",
-    "status": "pending",
+    "status": "published",
     "hook": "game",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "17982061857170882",
+    "published_at": "2026-12-23T17:03:08.540Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-24-guess-the-town",
@@ -6388,9 +6391,12 @@
       "media/ks-2026-12-23-only-in-the-kootenays-2-04.jpg"
     ],
     "caption": "Only in the Kootenays, No. 2: three more things on this week that I can't picture anywhere else.\n\nToday from 1 to 2 pm, the Nelson Museum, Archives & Gallery runs its Cold War Bunker Tour. On Christmas Eve at 1 pm, Club de Tricot meets at the AFKO on Baker Street in Nelson, and it's free. And on Sunday from 5 to 10 pm, Encore Brewing in Cranbrook has Laser Bowling at $40 an hour.\n\nA Cold War bunker, a French knitting club and laser bowling. Every Wednesday I pick three more.\n\nWhich one would you try first?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #nelsonbc #cranbrookbc #kootenaylife",
-    "status": "pending",
+    "status": "published",
     "hook": "named local thing",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18004352408825281",
+    "published_at": "2026-12-23T17:03:52.226Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-24-christmas-day-company",
