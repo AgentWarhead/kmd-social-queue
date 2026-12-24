@@ -5449,9 +5449,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-24T15:30:00Z",
     "caption": "From our home to yours: a warm and peaceful Christmas.\n\nThis year, our gatherings were filled with music, good food and wonderful people, and we hold every one of those moments with gratitude.\n\nMay your days be filled with love, peace and the company of those you hold dear.\n\nWith love, Chantal and Frantisek ❤️\n\n#MerryChristmas #Peace #Gratitude #SlocanValley #GlobalSymphonyForAUnitedWorld",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-24-christmas-eve.jpg"
+    "image": "media/gsuw-2026-12-24-christmas-eve.jpg",
+    "media_id": "18126781307285057",
+    "published_at": "2026-12-24T15:32:08.834Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-30-are-we-really-living",
