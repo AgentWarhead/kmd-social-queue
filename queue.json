@@ -6132,9 +6132,12 @@
     "publish_at": "2026-12-24T15:00:00Z",
     "image": "media/kh-2026-12-24-thank-you-castlegar.jpg",
     "caption": "A quick thank you before the holidays.\n\nTo the six people who run everything. To everyone who's filled a shift, driven a hamper, coached a kid, or turned up early to set out chairs.\n\nTo every group that got in touch this month to fix a listing or add a role.\n\nAnd to Nelson at its Best, who brought me this idea in the first place.\n\nKootenay Helpers is a few weeks old. Thanks for making it feel like it belongs here.\n\nSee you in the new year.\n\nBrett\n\n#castlegar #kootenays #thankyou #volunteers #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
-    "hook": "i-did-this"
+    "hook": "i-did-this",
+    "media_id": "18136163284897514",
+    "published_at": "2026-12-24T15:02:01.427Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "kl-2026-12-14-fridge-sheet",
