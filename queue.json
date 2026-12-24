@@ -6266,9 +6266,12 @@
       "media/kl-2026-12-24-guess-the-town-04.jpg"
     ],
     "caption": "Guess the town. Put your guess in the comments before you swipe.\n\nThe first clue is more campgrounds than coffee shops. Then a marina and a golf course. Then motels and lodges, out in the Boundary.\n\nAll three come straight from the town's own page on The Kootenay List. The answer is on the last slide, with the town on the map.\n\nGot it on the first clue? Tell me.\n\nkootenaylist.ca/towns\n\n#kootenaylist #kootenays #explorebc #smalltownlife #didyouknow",
-    "status": "pending",
+    "status": "published",
     "hook": "game",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "17919820155563744",
+    "published_at": "2026-12-24T17:02:23.731Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "kl-2026-12-25-town-tree-reel",
@@ -6415,9 +6418,12 @@
       "media/ks-2026-12-24-christmas-day-company-04.jpg"
     ],
     "caption": "If you'd like somewhere to be on Christmas Day, here are three places.\n\nIn Creston, Demetre's No One Eats Alone Christmas Dinner is at 1 pm at the Creston Legion, Branch 29. Reservations are required. At Whitewater near Nelson, the lifts run 11 am to 3 pm and the Day Lodge is open 10:15 am to 3:15 pm. In Kimberley, Buckhorn and Main Mountain Eatery serves a Christmas Dinner Buffet from 5 to 9 pm, with reservations by email.\n\nSave this for tomorrow, and send it to a friend.\n\nkootenayslate.ca/christmas\n\n#kootenayslate #christmasday #crestonbc #kimberleybc #christmasdinner",
-    "status": "pending",
+    "status": "published",
     "hook": "if-you-x",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18116406671273521",
+    "published_at": "2026-12-24T17:02:49.301Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ks-2026-12-25-pick-your-boxing-day",
