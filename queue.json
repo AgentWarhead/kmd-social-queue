@@ -6280,9 +6280,12 @@
     "video": "media/kl-2026-12-25-town-tree-reel.mp4",
     "cover": "media/kl-2026-12-25-town-tree-reel-cover.jpg",
     "caption": "Merry Christmas from every town on The Kootenay List.\n\nI built this tree out of the name of every town on the List, from the biggest to the smallest, and let them fall into place like snow. Can you find yours? Tell me where it landed.\n\nThank you for shopping local this year.\n\nkootenaylist.ca/towns\n\n#kootenaylist #kootenays #kootenaylife #lovewhereyoulive #supportlocalbc",
-    "status": "pending",
+    "status": "published",
     "hook": "dated moment",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18114258128340286",
+    "published_at": "2026-12-25T17:02:30.322Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-12-14-santa-tracker",
@@ -6431,9 +6434,12 @@
     "publish_at": "2026-12-25T17:00:00Z",
     "image": "media/ks-2026-12-25-pick-your-boxing-day.jpg",
     "caption": "Merry Christmas from me and the Slate.\n\nNow the vote. Tomorrow is Boxing Day, and two nights out want your Saturday. Finley's Bar & Grill in Nelson starts its Boxing Day Bash at 12 pm, with no cover before 10 pm. The Double Barrel in Castlegar has the Boxing Day Banger from 9 pm to 2 am, and tickets are $20.\n\nAn afternoon start in Nelson, or a late night in Castlegar? Vote in the comments: Nelson or Castlegar.\n\nkootenayslate.ca\n\n#kootenayslate #boxingday #pickyourfriday #nelsonbc #castlegarbc",
-    "status": "pending",
+    "status": "published",
     "hook": "which-one-are-you",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18156983383514387",
+    "published_at": "2026-12-25T17:02:38.522Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "ld-2026-12-19-launch-trailer",
