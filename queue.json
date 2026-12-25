@@ -6469,5 +6469,325 @@
     "fb_ai_labeled": true,
     "fb_post_id": "122138990888844963",
     "fb_posted_at": "2026-12-25T13:31:52.409Z"
+  },
+  {
+    "id": "2026-12-28-must-be-named-dave",
+    "publish_at": "2026-12-28T15:00:00Z",
+    "image": "images/kmd-2026-12-28-must-be-named-dave.jpg",
+    "caption": "Dave's Decks is hiring, but you have to be named Dave. Sorry Steve.\n\nI made this company up, but posters on poles are still how a lot of us find out about stuff around here and they're great until it rains. If you've got a website you can just put the job on there and people can apply from their phone whenever they get around to it.\n\nI made a video of how the all Dave company works out, that one's going up tomorrow.\n\nkootenaymade.ca\n\n#Kootenays #KootenayBusiness #NowHiring #SmallTownBC #KootenayMade",
+    "status": "pending",
+    "hook": "pov",
+    "ai": true
+  },
+  {
+    "id": "kh-2026-12-28-no-volunteers",
+    "account": "helpers",
+    "publish_at": "2026-12-28T15:00:00Z",
+    "video": "media/kh-2026-12-28-no-volunteers.mp4",
+    "cover": "media/kh-2026-12-28-no-volunteers-cover.jpg",
+    "caption": "I took all the volunteers out of one town to see what it would look like. No coach, nobody at the food bank, nobody reading at story time, nobody to open up the fire hall. It gets pretty dark pretty quick.\n\nEverybody comes back at the end except for one spot, and I left that one for you if you've been thinking about helping out. You don't have to run anything. Pick your town and see if there's something on there you'd actually like doing. It's free and you don't need an account.\n\nkootenayhelpers.ca\n\nWho does a ton for your town? Give them a shout out.\n\n#kootenays #volunteer #smalltown #communityfirst #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2026-12-28-all-in-favour",
+    "account": "lapphund",
+    "publish_at": "2026-12-28T16:00:00Z",
+    "image": "images/ld-2026-12-28-all-in-favour.jpg",
+    "caption": "It's Monday and nobody here wants a meeting, they want a walk 🐾\n\nThe mug is a real one by the way! It says \"This meeting could have been a walk\" and it's in our shop if you need one for work. lapphunddesigns.com\n\nWhat do you say at your house when it's time to go? If you're in Finland, Sweden or Norway tell us how you say it there!\n.\n.\n#FinnishLapphund #MondayMood #finsklapphund #DogHumour #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "kl-2026-12-28-one-town-is-fake",
+    "account": "list",
+    "publish_at": "2026-12-28T17:00:00Z",
+    "video": "media/kl-2026-12-28-one-town-is-fake.mp4",
+    "cover": "media/kl-2026-12-28-one-town-is-fake-cover.jpg",
+    "caption": "One of these towns isn't real, I made it up. You get a couple seconds to pick before it moves on, and then there's a second round that's harder.\n\nNo googling! Let me know how you did.\n\nAll the real ones have their own page on The Kootenay List with the businesses that are there. If you've got a business go make sure you're on it, it's free. kootenaylist.ca/towns\n\n#kootenaylist #kootenays #kootenaylife #bcroadtrip #smalltownbc",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2026-12-28-count-the-hockey",
+    "account": "slate",
+    "publish_at": "2026-12-28T17:00:00Z",
+    "video": "media/ks-2026-12-28-count-the-hockey.mp4",
+    "cover": "media/ks-2026-12-28-count-the-hockey-cover.jpg",
+    "caption": "1,049 people live in Kaslo and this is how many hockey groups they've got. See if you can count them all.\n\nI got the names and nights off the arena's weekly schedule and that's only the hockey. The figure skaters and the little kids need the ice too, so I feel for whoever has to keep cleaning it.\n\nWhat did you get?\n\nIf you want to see what's on tonight where you are, have a look at kootenayslate.ca\n\n#kootenayslate #kaslobc #hockeytown #kootenaylake #smalltownhockey",
+    "status": "pending",
+    "hook": "dated-moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "2026-12-29-daves-decks",
+    "publish_at": "2026-12-29T15:00:00Z",
+    "video": "images/kmd-2026-12-29-daves-decks.mp4",
+    "cover": "images/kmd-2026-12-29-daves-decks-cover.jpg",
+    "caption": "So this company only hires people named Dave and it got a little out of hand.\n\nDave's Decks isn't real, but the website stuff in the video is what I actually build. Somebody can apply for a job on your site, or pick their own day, or start a quote without having to phone you first.\n\nMy websites start at $2,000 + GST. Booking and quote tools depend on what you need so we'd figure that part out together. All my prices are up at kootenaymade.ca/pricing so you can look before you ever talk to me.\n\nWhat would yours be called if everybody who worked there had to have your name?\n\n#Kootenays #KootenayBusiness #SmallBusinessHumour #WebDesign #KootenayMade",
+    "status": "pending",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2026-12-29-came-to-say-no",
+    "account": "helpers",
+    "publish_at": "2026-12-29T15:00:00Z",
+    "image": "media/kh-2026-12-29-came-to-say-no.jpg",
+    "caption": "We all know this person. They went to the meeting planning to say no and came home in charge of the chairs.\n\nIf that's you, thank you, seriously. It's also ok to say no once in a while. There's more than 400 volunteer jobs up on Kootenay Helpers right now so hopefully we can find you some backup.\n\nIf it's not you, go ahead and tag them so they see this.\n\nkootenayhelpers.ca\n\n#kootenays #volunteerlife #smalltownlife #communityhall #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2026-12-29-who-ate-the-cookies",
+    "account": "lapphund",
+    "publish_at": "2026-12-29T16:00:00Z",
+    "video": "images/ld-2026-12-29-who-ate-the-cookies.mp4",
+    "cover": "images/ld-2026-12-29-who-ate-the-cookies-cover.jpg",
+    "caption": "Ok, who ate the cookies? 🍪\n\nWatch until the end for the one who says \"what cookies?\" and almost gets away with it.\n\n(They're dog cookies, don't worry!)\n\nWould yours be the one covered in crumbs or the one with the straight face?\n.\n.\n#FinnishLapphund #finsklapphund #suomenlapinkoira #DogHumour #LapphundDesigns",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "kl-2026-12-29-dog-locked-the-car",
+    "account": "list",
+    "publish_at": "2026-12-29T17:00:00Z",
+    "image": "media/kl-2026-12-29-dog-locked-the-car.jpg",
+    "caption": "You go out to warm up the car, the keys are in it, and the dog steps on the lock button. Now he's got the heat and you've got a housecoat.\n\nThere's locksmiths on The Kootenay List in Castlegar, Cranbrook, Nelson and Trail. Give the closest one a call and ask if they do cars. You can also hit Keep on one now so it's already saved on your phone if this ever happens to you.\n\nkootenaylist.ca/locksmiths\n\nHas anybody's dog actually done this??\n\n#kootenaylist #cranbrook #mountainlife #bclocal #findlocal",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2026-12-29-karaoke-week",
+    "account": "slate",
+    "publish_at": "2026-12-29T17:00:00Z",
+    "video": "media/ks-2026-12-29-karaoke-week.mp4",
+    "cover": "media/ks-2026-12-29-karaoke-week-cover.jpg",
+    "caption": "There's karaoke four nights next week that I know of (January 6 to 10):\n\nWednesday and Sunday at Finley's in Nelson\nThursday at the Kodiak Lounge in Fernie\nSaturday at the Uptown Tavern in Nelson\n\nThey all start at 9 pm. You don't have to be good at it, the whole room ends up singing anyway.\n\nIf I'm missing one let me know so I can get it up there. kootenayslate.ca\n\n#kootenayslate #karaoke #nelsonbc #ferniebc #kootenaynightlife",
+    "status": "pending",
+    "hook": "dated-moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "2026-12-30-open-but-nobody-can-tell",
+    "publish_at": "2026-12-30T15:00:00Z",
+    "image": "images/kmd-2026-12-30-open-but-nobody-can-tell.jpg",
+    "caption": "This is kinda what it looks like when somebody searches for your shop and nothing comes up. You're in there, you're open, they just can't tell.\n\nThe smallest website I build is called the Trailhead and it's for this. People can find you by your name and in your own town, it's easy to read on a phone, and it's yours to keep. It's $2,000 + GST, or $1,800 if your business is in the Kootenays. You can split the $1,800 up too, it's $450 to start and then 12 monthly payments of $128 ($1,986 total). Usually takes me 2 to 3 weeks.\n\nThere's more about it at kootenaymade.ca/services/websites\n\n#Kootenays #KootenayBusiness #SmallBusinessWebsite #SnowDay #KootenayMade",
+    "status": "pending",
+    "hook": "pov",
+    "ai": true
+  },
+  {
+    "id": "kh-2026-12-30-hold-babies",
+    "account": "helpers",
+    "publish_at": "2026-12-30T15:00:00Z",
+    "image": "media/kh-2026-12-30-hold-babies.jpg",
+    "caption": "The Kaslo Family Centre is looking for people to hold babies. Like that's the actual volunteer job, you hold babies and play with the little kids while their parents are busy with a program there.\n\nI bet you just thought of somebody who'd be perfect for it.\n\nKaslo Community Services runs it and their number is on the listing, so give them a call and ask about times. You might need a criminal record check first, they'll let you know.\n\nIt's up with the other Kaslo ones at kootenayhelpers.ca/town/kaslo\n\n#kaslobc #kootenaylake #westkootenay #volunteer #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2026-12-30-best-stick",
+    "account": "lapphund",
+    "publish_at": "2026-12-30T16:00:00Z",
+    "image": "images/ld-2026-12-30-best-stick.jpg",
+    "caption": "Taking the tree down is hard on everybody 🎄 It's the best stick they've ever had and they weren't even allowed to carry it.\n\nIs yours still up? No judgement if it is!\n.\n.\n#FinnishLapphund #ByeByeChristmas #suomenlapinkoira #LappyLove #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "kl-2026-12-30-who-stole-salmo",
+    "account": "list",
+    "publish_at": "2026-12-30T17:00:00Z",
+    "video": "media/kl-2026-12-30-who-stole-salmo.mp4",
+    "cover": "media/kl-2026-12-30-who-stole-salmo-cover.jpg",
+    "caption": "Somebody stole Salmo right off the sign and I know who did it. You're probably not going to like it.\n\nSalmo has its own page on The Kootenay List with places to eat, places to stay, who fixes things and what there is to do. Next time you're heading through, stop for a bit. kootenaylist.ca/town/salmo\n\nWhat other town does everybody just drive right through? I want to do another one of these.\n\n#kootenaylist #salmobc #westkootenay #bcroadtrip #supportlocalbc",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2026-12-30-wild-chicken-bonspiel",
+    "account": "slate",
+    "publish_at": "2026-12-30T17:00:00Z",
+    "image": "media/ks-2026-12-30-wild-chicken-bonspiel.jpg",
+    "caption": "Ok this has to be one of the best things on the calendar for January. There's a curling bonspiel in Creston where the first team out wins rubber chickens.\n\nIt's the Wild Chicken Bonspiel, Saturday and Sunday January 9 and 10 at the Creston Curling Club. They ask the teams to pick chicken names, and some of last year's winners were the Feather Pluckers, Boiled & Dangerous and the Silly Cluckers. They do a draw to the button too, and in 2025 second place got a frozen chicken.\n\nWhat would you call your team?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #crestonbc #curling #bonspiel",
+    "status": "pending",
+    "hook": "dated-moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "2026-12-31-marble-race-one",
+    "publish_at": "2026-12-31T15:00:00Z",
+    "video": "images/kmd-2026-12-31-marble-race-one.mp4",
+    "cover": "images/kmd-2026-12-31-marble-race-one-cover.jpg",
+    "caption": "I turned 8 Kootenay towns into marbles and raced them down a hill to catch the ferry. I only let them go once so whatever happened, happened.\n\nCastlegar got there first and still missed the boat because of low cloud. If you've ever tried to fly out of here you know how that goes. Cranbrook ended up winning it.\n\nIt did remind me of phone lines a bit. Only so many people can get through at once, and the first one to call can still be the one who gives up. A website doesn't really have that problem.\n\nI'm doing another one next Thursday. Who are you cheering for?\n\nkootenaymade.ca\n\n#Kootenays #Castlegar #Cranbrook #MarbleRace #KootenayMade",
+    "status": "pending",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2026-12-31-say-when",
+    "account": "helpers",
+    "publish_at": "2026-12-31T15:00:00Z",
+    "image": "media/kh-2026-12-31-say-when.jpg",
+    "caption": "Something that would really help if your group is looking for volunteers is putting the day and time in there.\n\nI checked on Christmas Day and only about 1 in 4 of the jobs on Kootenay Helpers say when. I get it, sometimes it changes. But even \"Tuesdays 9 to 11\" or just the next date is great, because then somebody can look at their calendar and see that they're free.\n\nIt's free to post one and takes about 5 minutes. If your group is already up there you can claim the page and put it in your own words. kootenayhelpers.ca/for-organizations\n\n#kootenays #nonprofit #communitygroups #volunteersneeded #kootenayhelpers",
+    "status": "pending",
+    "hook": "labeled-advice",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2026-12-31-three-am",
+    "account": "lapphund",
+    "publish_at": "2026-12-31T16:00:00Z",
+    "video": "images/ld-2026-12-31-three-am.mp4",
+    "cover": "images/ld-2026-12-31-three-am-cover.jpg",
+    "caption": "Does anybody else wake up at 3 am to this? 👀\n\nThere's the one who has to check every room, the one who just stands there staring at you, the one who sings, and the one who has your sock.\n\nWhich one is yours?? Some of them are probably all four.\n.\n.\n#FinnishLapphund #LappyLove #suomenlapinkoira #DogsOfInstagram #LapphundDesigns",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "kl-2026-12-31-nice-photo-of-the-shop",
+    "account": "list",
+    "publish_at": "2026-12-31T17:00:00Z",
+    "image": "media/kl-2026-12-31-nice-photo-of-the-shop.jpg",
+    "caption": "This is about how it goes when you try to get a nice photo of your shop around here.\n\nIf you're on The Kootenay List you can put up to 4 of your own photos on your page, plus your logo and a bit about what you do in your own words. It's free, you just send it all in through the claim form. It doesn't have to be fancy, take one out front with your phone.\n\nkootenaylist.ca/claim\n\nWhat hangs around outside your shop? Deer? Somebody else's cat?\n\n#kootenaylist #kootrocks #kootenaybusiness #shopindependent #smallbizbc",
+    "status": "pending",
+    "hook": "pov",
+    "ai": true,
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2026-12-31-silent-book-club",
+    "account": "slate",
+    "publish_at": "2026-12-31T17:00:00Z",
+    "video": "media/ks-2026-12-31-silent-book-club.mp4",
+    "cover": "media/ks-2026-12-31-silent-book-club-cover.jpg",
+    "caption": "There's a Silent Book Club in Nelson next Wednesday, January 6, at Backroads Brewing. You bring whatever you're reading, get there around 6:30, and then everybody just reads from 7 to 8. Nobody's going to ask you what you thought of it. Maybe don't bring chips though.\n\nThey do it the first Wednesday of every month so if you can't make this one there's always February.\n\nkootenayslate.ca\n\n#kootenayslate #nelsonbc #silentbookclub #bookclub #thingstodo",
+    "status": "pending",
+    "hook": "dated-moment",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "2027-01-01-race-one-standings",
+    "publish_at": "2027-01-01T15:00:00Z",
+    "image": "images/kmd-2027-01-01-race-one-standings.jpg",
+    "caption": "Here's where everybody's at after the first race. Cranbrook is on top and I'm sure we're all going to hear about it.\n\nKaslo's second and Fernie's third, then it goes Nelson, Creston, Trail, Castlegar and Rossland.\n\nI live in Castlegar so 7th hurts a bit, but I'm not touching the results. The points carry over all season and I'm doing a race every Thursday, so there's lots of time to catch up.\n\nWhen I'm not racing marbles I build websites. kootenaymade.ca\n\n#Kootenays #KootenayTownLeague #Cranbrook #Rossland #KootenayMade",
+    "status": "pending",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2027-01-01-a-match",
+    "account": "helpers",
+    "publish_at": "2027-01-01T15:00:00Z",
+    "video": "media/kh-2027-01-01-a-match.mp4",
+    "cover": "media/kh-2027-01-01-a-match-cover.jpg",
+    "caption": "He likes driving, he hates committees, and he's free Mondays. It took a bit but there was something for him.\n\nI think a lot of people figure volunteering means sitting in meetings, and some of it does, but there's lots on there that doesn't. Have a look at what's in your town and see if anything sounds like you. kootenayhelpers.ca\n\nWhat would yours say? One thing you like, one thing you hate, and when you're free.\n\n#kootenays #volunteering #newyear #kootenaylife #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2027-01-01-group-photo",
+    "account": "lapphund",
+    "publish_at": "2027-01-01T16:00:00Z",
+    "images": [
+      "images/ld-2027-01-01-group-photo-1.jpg",
+      "images/ld-2027-01-01-group-photo-2.jpg",
+      "images/ld-2027-01-01-group-photo-3.jpg",
+      "images/ld-2027-01-01-group-photo-4.jpg",
+      "images/ld-2027-01-01-group-photo-5.jpg",
+      "images/ld-2027-01-01-group-photo-6.jpg"
+    ],
+    "caption": "If you've ever tried to get one nice photo of your dog you know how this goes. Now try it with eight of them 📸\n\nSwipe to the end, it was so close!\n\nHow many tries does it usually take you? We'd love to see your worst ones.\n.\n.\n#FinnishLapphund #DogPhotography #finsklapphund #LappyLife #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "kl-2027-01-01-say-this-town",
+    "account": "list",
+    "publish_at": "2027-01-01T17:00:00Z",
+    "video": "media/kl-2027-01-01-say-this-town.mp4",
+    "cover": "media/kl-2027-01-01-say-this-town-cover.jpg",
+    "caption": "Say Ymir out loud before you watch this.\n\nI picked five Kootenay town names that trip people up and put in how locals say them. Turn your sound on and see how many you get. The last one's pretty easy.\n\nIf you live in one of them and you say it different let me know, I'd rather hear it from you. They've all got a page on The Kootenay List too. kootenaylist.ca/towns\n\n#kootenaylist #kootenays #ymirbc #nakusp #bctowns",
+    "status": "pending",
+    "hook": "comment-a-word",
+    "fb_skipped": "scheduled natively on The Kootenay List page"
+  },
+  {
+    "id": "ks-2027-01-01-elvis-ham-or-goat",
+    "account": "slate",
+    "publish_at": "2027-01-01T17:00:00Z",
+    "image": "media/ks-2027-01-01-elvis-ham-or-goat.jpg",
+    "caption": "A few options if you don't have plans for next weekend yet.\n\nThere's a meat draw at the Nelson Legion on Friday the 8th from 3 to 5. You buy a ticket and maybe you go home with a roast.\n\nSaturday the 9th Ben Thompson is doing his Elvis show at The Bailey Theatre in Trail. 7:30 pm, all ages, $60.\n\nAlso on Saturday, there's a folk rock band from Vernon called One Strong Goat at Harry's Hall in Castlegar. 7 pm, $25 ahead or $30 at the door.\n\nI wanted to say go to all three but Elvis and the goat are on the same night. So which one?\n\nkootenayslate.ca\n\n#kootenayslate #nelsonbc #trailbc #castlegarbc #kootenaylife",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+  },
+  {
+    "id": "2027-01-02-is-the-pass-open",
+    "publish_at": "2027-01-02T15:00:00Z",
+    "video": "images/kmd-2027-01-02-is-the-pass-open.mp4",
+    "cover": "images/kmd-2027-01-02-is-the-pass-open-cover.jpg",
+    "caption": "I'm pretty sure everybody who lives here has gotten the \"is the pass open?\" text. So this is what it would look like if it had its own website, which nobody asked for.\n\n(It's just for fun, please check DriveBC before you actually go.)\n\nEvery business has one of those questions though. Are you open, where are your prices, do you come out to Trail. If the answer is right at the top of your website then people can find it at 11 at night and you don't have to keep typing it out.\n\nI build websites in the Kootenays, they start at $2,000 + GST. kootenaymade.ca/services/websites\n\nWhat's the one you get asked all the time?\n\n#Kootenays #KootenayPass #KootenayBusiness #SmallBusinessWebsite #KootenayMade",
+    "status": "pending",
+    "hook": "pov"
+  },
+  {
+    "id": "kh-2027-01-02-astronaut-superhero-you",
+    "account": "helpers",
+    "publish_at": "2027-01-02T15:00:00Z",
+    "image": "media/kh-2027-01-02-astronaut-superhero-you.jpg",
+    "caption": "If you're the one who makes the pancakes, or ties the skates, or finds the missing mitt, there's a pretty good chance some kid has drawn a picture of you.\n\nYou probably don't get told thanks enough, so thank you.\n\nKnow somebody like that? Send them this. They'll say it was nothing but send it anyway.\n\nkootenayhelpers.ca\n\n#kootenays #thankavolunteer #smalltown #kootenaylife #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2027-01-02-zoomies",
+    "account": "lapphund",
+    "publish_at": "2027-01-02T16:00:00Z",
+    "video": "images/ld-2027-01-02-zoomies.mp4",
+    "cover": "images/ld-2027-01-02-zoomies-cover.jpg",
+    "caption": "Zoomies!! 💨 Turn your sound on and let it go around a few times.\n\nWhat sets yours off? Bath time, snow, or nothing at all?\n.\n.\n#FinnishLapphund #Zoomies #finsklapphund #LappyLife #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "2027-01-03-which-one-next",
+    "publish_at": "2027-01-03T15:00:00Z",
+    "image": "images/kmd-2027-01-03-which-one-next.jpg",
+    "caption": "Ok I need some help picking the next one. I'm doing a series on websites nobody asked for and I'm stuck between these three.\n\n1. Did the plane land? If you've ever booked a flight into Castlegar you get it.\n2. Is Kevin lying? He says it's knee deep up there. He always says that.\n3. Shorts yet? Just a yes or a no, every day from March on.\n\nComment a number and I'll make whichever one gets the most. If nobody votes I'm going with Kevin.\n\nI build normal ones too. kootenaymade.ca\n\n#Kootenays #KootenayLife #CastlegarBC #SkiBC #KootenayMade",
+    "status": "pending",
+    "hook": "which-one-are-you"
+  },
+  {
+    "id": "kh-2027-01-03-lost-mitt",
+    "account": "helpers",
+    "publish_at": "2027-01-03T15:00:00Z",
+    "image": "media/kh-2027-01-03-lost-mitt.jpg",
+    "caption": "I love that people do this. You drop a mitt, somebody comes along and sticks it up on a fence post so you'll see it on your way back, and you never find out who it was.\n\nHas anybody actually gotten theirs back this way? Where was it?\n\nAnd if you want to do something nice for your town this year there's lots to pick from at kootenayhelpers.ca\n\n#kootenays #smalltownbc #kootenaywinter #neighbours #kootenayhelpers",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+  },
+  {
+    "id": "ld-2027-01-03-bathroom-door",
+    "account": "lapphund",
+    "publish_at": "2027-01-03T16:00:00Z",
+    "image": "images/ld-2027-01-03-bathroom-door.jpg",
+    "caption": "You just don't get to go to the bathroom alone once you have a Lappy 🚪\n\nDo yours wait outside the door or do they come right in and sit down?\n.\n.\n#FinnishLapphund #NeverAlone #suomenlapinkoira #DogsOfInstagram #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
   }
 ]

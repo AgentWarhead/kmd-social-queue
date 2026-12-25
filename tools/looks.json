@@ -194,6 +194,31 @@
    "look": "lit name tree",
    "ground": "cedar",
    "object": "christmas tree"
+  },
+  "kl-2026-12-28-one-town-is-fake": {
+   "look": "night road signs film",
+   "ground": "blue",
+   "object": "road signs"
+  },
+  "kl-2026-12-29-dog-locked-the-car": {
+   "look": "woodcut night scene",
+   "ground": "charcoal",
+   "object": "dog in a car"
+  },
+  "kl-2026-12-30-who-stole-salmo": {
+   "look": "cartoon case film",
+   "ground": "mint",
+   "object": "cut town sign"
+  },
+  "kl-2026-12-31-nice-photo-of-the-shop": {
+   "look": "printed snapshot",
+   "ground": "cream",
+   "object": "deer"
+  },
+  "kl-2027-01-01-say-this-town": {
+   "look": "lie detector film",
+   "ground": "black",
+   "object": "lie detector"
   }
  }
 }
