@@ -6453,9 +6453,15 @@
     "id": "2026-12-25-merry-christmas",
     "publish_at": "2026-12-25T13:30:00Z",
     "caption": "Merry Christmas, Kootenays!! 🎄\n\nGive it a shake! The snow's falling, the lights are on, and for once the train is right on time.\n\nIf you run a business here, today's the day to leave the phone in the other room. Eat the chocolate first. Go throw a snowball at somebody you love.\n\nAnd if you're working today, clearing the roads, looking after people or keeping the coffee on, thank you. Save yourself the biggest piece of pie.\n\nFrom my place in Castlegar to yours, I hope it's a loud, warm, wrapping-paper-everywhere kind of morning.\n\nBrett\n\n#MerryChristmas #Kootenays #CastlegarBC #KootenayLife #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "dated moment",
     "image": "images/kmd-20261225-snow-globe.jpg",
-    "ai": true
+    "ai": true,
+    "media_id": "18363193054170761",
+    "published_at": "2026-12-25T13:31:45.544Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_ai_labeled": true,
+    "fb_post_id": "122138990888844963",
+    "fb_posted_at": "2026-12-25T13:31:52.409Z"
   }
 ]
