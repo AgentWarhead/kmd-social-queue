@@ -219,6 +219,31 @@
    "look": "lie detector film",
    "ground": "black",
    "object": "lie detector"
+  },
+  "kl-2027-01-04-i-know-a-guy": {
+   "look": "stitched felt film",
+   "ground": "blue",
+   "object": "furnace guy window"
+  },
+  "kl-2027-01-05-phone-book-new-job": {
+   "look": "storybook painting",
+   "ground": "paper",
+   "object": "phone book"
+  },
+  "kl-2027-01-06-the-bulletin-board": {
+   "look": "paper collage film",
+   "ground": "sand",
+   "object": "bulletin board"
+  },
+  "kl-2027-01-07-moms-getting-your-calls": {
+   "look": "needlepoint",
+   "ground": "green",
+   "object": "mom on the phone"
+  },
+  "kl-2027-01-08-following": {
+   "look": "wooden toy film",
+   "ground": "charcoal",
+   "object": "crowded couch"
   }
  }
 }

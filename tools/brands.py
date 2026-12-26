@@ -31,6 +31,9 @@ BRANDS = {
         # override in the same commit that adds its episode: the gate reports "overposting" until you do.
         'day_overrides': {
             '2026-10-14': 2,
+            # Staging, 2026-12-25: Saturday January 9 is the film people vote for on January 3. Remove this line in
+            # the same commit that adds it.
+            '2027-01-09': 0,
         },
     },
     'lapphund': {
