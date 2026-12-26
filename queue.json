@@ -6491,6 +6491,32 @@
     "fb_skipped": "scheduled natively on the Kootenay Helpers page"
   },
   {
+    "id": "ld-2026-12-26-new-shop",
+    "account": "lapphund",
+    "publish_at": "2026-12-26T16:00:00Z",
+    "images": [
+      "images/ld-2026-12-26-new-shop-01.jpg",
+      "images/ld-2026-12-26-new-shop-02.jpg",
+      "images/ld-2026-12-26-new-shop-03.jpg",
+      "images/ld-2026-12-26-new-shop-04.jpg"
+    ],
+    "caption": "Our new shop is open!! 🎉\n\nWe've been working on this for months and we couldn't sit on it any longer, so come have a look around. You can shop by coat, there are free colouring pages to print, and if you tap the switch on the front page your Lappy turns into a puppy.\n\nThe next part is the one we're most excited about. You'll be able to upload a photo of your own dog and get a design made of them, for a tee, hoodie, crewneck or mug. We want to hold the first prints ourselves before we open it up, so it's not quite ready, but it's coming soon!\n\nlapphunddesigns.com (link in bio)\n\nWhich coat are you going to look for first?\n.\n.\n#FinnishLapphund #finsklapphund #suomenlapinkoira #LappyLove #LapphundDesigns",
+    "status": "pending",
+    "hook": "which-one-are-you",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
+    "id": "ld-2026-12-27-puppies-are-here",
+    "account": "lapphund",
+    "publish_at": "2026-12-27T16:00:00Z",
+    "video": "images/ld-2026-12-27-puppies-are-here.mp4",
+    "cover": "images/ld-2026-12-27-puppies-are-here-cover.jpg",
+    "caption": "Turn your sound on, somebody let the puppies out of the basket 🐾\n\nWe finally have a puppy line! They get their own page in the new shop, with tees, hoodies, mugs, stickers and a blanket full of sleeping puppies. lapphunddesigns.com (link in bio)\n\nWe're also getting close on designs made from a photo of your own dog, and we'll tell you here as soon as that opens.\n\nDo you still have a picture of yours as a puppy? Put it in the comments, we want to see all of them!\n.\n.\n#FinnishLapphund #LapphundPuppy #finsklapphund #suomenlapinkoira #LapphundDesigns",
+    "status": "pending",
+    "hook": "pov",
+    "fb_skipped": "scheduled natively on the Lapphund Designs page"
+  },
+  {
     "id": "ld-2026-12-28-all-in-favour",
     "account": "lapphund",
     "publish_at": "2026-12-28T16:00:00Z",
