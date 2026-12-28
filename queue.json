@@ -6475,9 +6475,15 @@
     "publish_at": "2026-12-28T15:00:00Z",
     "image": "images/kmd-2026-12-28-must-be-named-dave.jpg",
     "caption": "Dave's Decks is hiring, but you have to be named Dave. Sorry Steve.\n\nI made this company up, but posters on poles are still how a lot of us find out about stuff around here and they're great until it rains. If you've got a website you can just put the job on there and people can apply from their phone whenever they get around to it.\n\nI made a video of how the all Dave company works out, that one's going up tomorrow.\n\nkootenaymade.ca\n\n#Kootenays #KootenayBusiness #NowHiring #SmallTownBC #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "ai": true
+    "ai": true,
+    "media_id": "17922999951258918",
+    "published_at": "2026-12-28T15:02:53.089Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_ai_labeled": true,
+    "fb_post_id": "122139467636844963",
+    "fb_posted_at": "2026-12-28T15:03:00.373Z"
   },
   {
     "id": "kh-2026-12-28-no-volunteers",
@@ -6486,9 +6492,12 @@
     "video": "media/kh-2026-12-28-no-volunteers.mp4",
     "cover": "media/kh-2026-12-28-no-volunteers-cover.jpg",
     "caption": "I took all the volunteers out of one town to see what it would look like. No coach, nobody at the food bank, nobody reading at story time, nobody to open up the fire hall. It gets pretty dark pretty quick.\n\nEverybody comes back at the end except for one spot, and I left that one for you if you've been thinking about helping out. You don't have to run anything. Pick your town and see if there's something on there you'd actually like doing. It's free and you don't need an account.\n\nkootenayhelpers.ca\n\nWho does a ton for your town? Give them a shout out.\n\n#kootenays #volunteer #smalltown #communityfirst #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18121604392828208",
+    "published_at": "2026-12-28T15:03:54.860Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "ld-2026-12-26-new-shop",
