@@ -6554,9 +6554,12 @@
     "video": "media/kl-2026-12-28-one-town-is-fake.mp4",
     "cover": "media/kl-2026-12-28-one-town-is-fake-cover.jpg",
     "caption": "One of these towns isn't real, I made it up. You get a couple seconds to pick before it moves on, and then there's a second round that's harder.\n\nNo googling! Let me know how you did.\n\nAll the real ones have their own page on The Kootenay List with the businesses that are there. If you've got a business go make sure you're on it, it's free. kootenaylist.ca/towns\n\n#kootenaylist #kootenays #kootenaylife #bcroadtrip #smalltownbc",
-    "status": "pending",
+    "status": "published",
     "hook": "which-one-are-you",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18364907461168023",
+    "published_at": "2026-12-28T17:03:45.268Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-12-28-count-the-hockey",
@@ -6565,9 +6568,12 @@
     "video": "media/ks-2026-12-28-count-the-hockey.mp4",
     "cover": "media/ks-2026-12-28-count-the-hockey-cover.jpg",
     "caption": "1,049 people live in Kaslo and this is how many hockey groups they've got. See if you can count them all.\n\nI got the names and nights off the arena's weekly schedule and that's only the hockey. The figure skaters and the little kids need the ice too, so I feel for whoever has to keep cleaning it.\n\nWhat did you get?\n\nIf you want to see what's on tonight where you are, have a look at kootenayslate.ca\n\n#kootenayslate #kaslobc #hockeytown #kootenaylake #smalltownhockey",
-    "status": "pending",
+    "status": "published",
     "hook": "dated-moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18422767435085121",
+    "published_at": "2026-12-28T17:04:24.242Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "2026-12-29-daves-decks",
