@@ -5434,9 +5434,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-29T15:30:00Z",
     "caption": "“We are all interconnected, interdependent for each other.”\n\nFrom our In Conversation series: honest conversations with the people at the heart of Global Symphony, about art, healing and what connects us.\n\nIn the first episode, Frantisek speaks about how art can reveal the threads that join us to one another, and to everything around us.\n\nEvery episode is free to watch on gsuw.org.\n\n#InConversation #ArtEmbracingAwareness #Interconnected #Kootenays #GlobalSymphonyForAUnitedWorld",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-29-in-conversation.jpg"
+    "image": "media/gsuw-2026-12-29-in-conversation.jpg",
+    "media_id": "18151215115596617",
+    "published_at": "2026-12-29T15:34:47.325Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-31-a-new-year",
