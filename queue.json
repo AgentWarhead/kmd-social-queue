@@ -6581,8 +6581,13 @@
     "video": "images/kmd-2026-12-29-daves-decks.mp4",
     "cover": "images/kmd-2026-12-29-daves-decks-cover.jpg",
     "caption": "So this company only hires people named Dave and it got a little out of hand.\n\nDave's Decks isn't real, but the website stuff in the video is what I actually build. Somebody can apply for a job on your site, or pick their own day, or start a quote without having to phone you first.\n\nMy websites start at $2,000 + GST. Booking and quote tools depend on what you need so we'd figure that part out together. All my prices are up at kootenaymade.ca/pricing so you can look before you ever talk to me.\n\nWhat would yours be called if everybody who worked there had to have your name?\n\n#Kootenays #KootenayBusiness #SmallBusinessHumour #WebDesign #KootenayMade",
-    "status": "pending",
-    "hook": "pov"
+    "status": "published",
+    "hook": "pov",
+    "media_id": "17962549383317172",
+    "published_at": "2026-12-29T15:04:25.641Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "2251041155843207",
+    "fb_posted_at": "2026-12-29T15:04:33.214Z"
   },
   {
     "id": "kh-2026-12-29-came-to-say-no",
@@ -6590,9 +6595,12 @@
     "publish_at": "2026-12-29T15:00:00Z",
     "image": "media/kh-2026-12-29-came-to-say-no.jpg",
     "caption": "We all know this person. They went to the meeting planning to say no and came home in charge of the chairs.\n\nIf that's you, thank you, seriously. It's also ok to say no once in a while. There's more than 400 volunteer jobs up on Kootenay Helpers right now so hopefully we can find you some backup.\n\nIf it's not you, go ahead and tag them so they see this.\n\nkootenayhelpers.ca\n\n#kootenays #volunteerlife #smalltownlife #communityhall #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18084601823767315",
+    "published_at": "2026-12-29T15:04:40.735Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "ld-2026-12-29-who-ate-the-cookies",
