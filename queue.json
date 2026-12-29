@@ -6625,9 +6625,12 @@
     "publish_at": "2026-12-29T17:00:00Z",
     "image": "media/kl-2026-12-29-dog-locked-the-car.jpg",
     "caption": "You go out to warm up the car, the keys are in it, and the dog steps on the lock button. Now he's got the heat and you've got a housecoat.\n\nThere's locksmiths on The Kootenay List in Castlegar, Cranbrook, Nelson and Trail. Give the closest one a call and ask if they do cars. You can also hit Keep on one now so it's already saved on your phone if this ever happens to you.\n\nkootenaylist.ca/locksmiths\n\nHas anybody's dog actually done this??\n\n#kootenaylist #cranbrook #mountainlife #bclocal #findlocal",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18112760506982042",
+    "published_at": "2026-12-29T17:03:06.987Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-12-29-karaoke-week",
@@ -6636,9 +6639,12 @@
     "video": "media/ks-2026-12-29-karaoke-week.mp4",
     "cover": "media/ks-2026-12-29-karaoke-week-cover.jpg",
     "caption": "There's karaoke four nights next week that I know of (January 6 to 10):\n\nWednesday and Sunday at Finley's in Nelson\nThursday at the Kodiak Lounge in Fernie\nSaturday at the Uptown Tavern in Nelson\n\nThey all start at 9 pm. You don't have to be good at it, the whole room ends up singing anyway.\n\nIf I'm missing one let me know so I can get it up there. kootenayslate.ca\n\n#kootenayslate #karaoke #nelsonbc #ferniebc #kootenaynightlife",
-    "status": "pending",
+    "status": "published",
     "hook": "dated-moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18385626688243932",
+    "published_at": "2026-12-29T17:04:50.687Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "2026-12-30-open-but-nobody-can-tell",
