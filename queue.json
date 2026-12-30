@@ -6651,9 +6651,15 @@
     "publish_at": "2026-12-30T15:00:00Z",
     "image": "images/kmd-2026-12-30-open-but-nobody-can-tell.jpg",
     "caption": "This is kinda what it looks like when somebody searches for your shop and nothing comes up. You're in there, you're open, they just can't tell.\n\nThe smallest website I build is called the Trailhead and it's for this. People can find you by your name and in your own town, it's easy to read on a phone, and it's yours to keep. It's $2,000 + GST, or $1,800 if your business is in the Kootenays. You can split the $1,800 up too, it's $450 to start and then 12 monthly payments of $128 ($1,986 total). Usually takes me 2 to 3 weeks.\n\nThere's more about it at kootenaymade.ca/services/websites\n\n#Kootenays #KootenayBusiness #SmallBusinessWebsite #SnowDay #KootenayMade",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "ai": true
+    "ai": true,
+    "media_id": "18212860171374704",
+    "published_at": "2026-12-30T15:04:43.102Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_ai_labeled": true,
+    "fb_post_id": "122139736862844963",
+    "fb_posted_at": "2026-12-30T15:04:50.401Z"
   },
   {
     "id": "kh-2026-12-30-hold-babies",
@@ -6661,9 +6667,12 @@
     "publish_at": "2026-12-30T15:00:00Z",
     "image": "media/kh-2026-12-30-hold-babies.jpg",
     "caption": "The Kaslo Family Centre is looking for people to hold babies. Like that's the actual volunteer job, you hold babies and play with the little kids while their parents are busy with a program there.\n\nI bet you just thought of somebody who'd be perfect for it.\n\nKaslo Community Services runs it and their number is on the listing, so give them a call and ask about times. You might need a criminal record check first, they'll let you know.\n\nIt's up with the other Kaslo ones at kootenayhelpers.ca/town/kaslo\n\n#kaslobc #kootenaylake #westkootenay #volunteer #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "17985817002155031",
+    "published_at": "2026-12-30T15:05:01.382Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "ld-2026-12-30-best-stick",
