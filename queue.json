@@ -6697,9 +6697,12 @@
     "video": "media/kl-2026-12-30-who-stole-salmo.mp4",
     "cover": "media/kl-2026-12-30-who-stole-salmo-cover.jpg",
     "caption": "Somebody stole Salmo right off the sign and I know who did it. You're probably not going to like it.\n\nSalmo has its own page on The Kootenay List with places to eat, places to stay, who fixes things and what there is to do. Next time you're heading through, stop for a bit. kootenaylist.ca/town/salmo\n\nWhat other town does everybody just drive right through? I want to do another one of these.\n\n#kootenaylist #salmobc #westkootenay #bcroadtrip #supportlocalbc",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18027713318724024",
+    "published_at": "2026-12-30T17:06:04.371Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-12-30-wild-chicken-bonspiel",
@@ -6707,9 +6710,12 @@
     "publish_at": "2026-12-30T17:00:00Z",
     "image": "media/ks-2026-12-30-wild-chicken-bonspiel.jpg",
     "caption": "Ok this has to be one of the best things on the calendar for January. There's a curling bonspiel in Creston where the first team out wins rubber chickens.\n\nIt's the Wild Chicken Bonspiel, Saturday and Sunday January 9 and 10 at the Creston Curling Club. They ask the teams to pick chicken names, and some of last year's winners were the Feather Pluckers, Boiled & Dangerous and the Silly Cluckers. They do a draw to the button too, and in 2025 second place got a frozen chicken.\n\nWhat would you call your team?\n\nkootenayslate.ca\n\n#kootenayslate #onlyinthekootenays #crestonbc #curling #bonspiel",
-    "status": "pending",
+    "status": "published",
     "hook": "dated-moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18144562717678398",
+    "published_at": "2026-12-30T17:06:15.168Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "2026-12-31-marble-race-one",
