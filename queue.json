@@ -6769,10 +6769,13 @@
     "publish_at": "2026-12-31T17:00:00Z",
     "image": "media/kl-2026-12-31-nice-photo-of-the-shop.jpg",
     "caption": "This is about how it goes when you try to get a nice photo of your shop around here.\n\nIf you're on The Kootenay List you can put up to 4 of your own photos on your page, plus your logo and a bit about what you do in your own words. It's free, you just send it all in through the claim form. It doesn't have to be fancy, take one out front with your phone.\n\nkootenaylist.ca/claim\n\nWhat hangs around outside your shop? Deer? Somebody else's cat?\n\n#kootenaylist #kootrocks #kootenaybusiness #shopindependent #smallbizbc",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
     "ai": true,
-    "fb_skipped": "scheduled natively on The Kootenay List page"
+    "fb_skipped": "scheduled natively on The Kootenay List page",
+    "media_id": "18101633150676437",
+    "published_at": "2026-12-31T17:03:10.658Z",
+    "verified_account": "kootenaylist"
   },
   {
     "id": "ks-2026-12-31-silent-book-club",
@@ -6781,9 +6784,12 @@
     "video": "media/ks-2026-12-31-silent-book-club.mp4",
     "cover": "media/ks-2026-12-31-silent-book-club-cover.jpg",
     "caption": "There's a Silent Book Club in Nelson next Wednesday, January 6, at Backroads Brewing. You bring whatever you're reading, get there around 6:30, and then everybody just reads from 7 to 8. Nobody's going to ask you what you thought of it. Maybe don't bring chips though.\n\nThey do it the first Wednesday of every month so if you can't make this one there's always February.\n\nkootenayslate.ca\n\n#kootenayslate #nelsonbc #silentbookclub #bookclub #thingstodo",
-    "status": "pending",
+    "status": "published",
     "hook": "dated-moment",
-    "fb_skipped": "scheduled natively on The Kootenay Slate page"
+    "fb_skipped": "scheduled natively on The Kootenay Slate page",
+    "media_id": "18109086977546142",
+    "published_at": "2026-12-31T17:04:47.583Z",
+    "verified_account": "kootenayslate"
   },
   {
     "id": "2027-01-01-race-one-standings",
