@@ -5446,9 +5446,12 @@
     "account": "gsuw",
     "publish_at": "2026-12-31T15:30:00Z",
     "caption": "As one year ends and another begins, we wish you a new year of peace, kindness and connection.\n\nRebirth, a work by Frantisek, shows a figure curled within a soft circle of warm light, a quiet image of renewal.\n\nLike the turning of the year, it reminds us that every ending holds a new beginning.\n\nThank you for being part of this symphony. We look forward to singing together again at the concert on April 10.\n\nIf you would like to begin the new year as a member, membership is free, and your name becomes part of the circle.\n\nWith love, Chantal and Frantisek ❤️\n\nJoining takes a minute on gsuw.org.\n\n#HappyNewYear #Peace #Kindness #ArtEmbracingAwareness #SlocanValley",
-    "status": "pending",
+    "status": "published",
     "fb_skipped": "scheduled natively on the Global Symphony for a United World page",
-    "image": "media/gsuw-2026-12-31-a-new-year.jpg"
+    "image": "media/gsuw-2026-12-31-a-new-year.jpg",
+    "media_id": "18075761567623934",
+    "published_at": "2026-12-31T15:33:34.963Z",
+    "verified_account": "gsuw_official"
   },
   {
     "id": "gsuw-2026-12-24-christmas-eve",
