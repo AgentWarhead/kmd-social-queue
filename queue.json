@@ -6723,8 +6723,13 @@
     "video": "images/kmd-2026-12-31-marble-race-one.mp4",
     "cover": "images/kmd-2026-12-31-marble-race-one-cover.jpg",
     "caption": "I turned 8 Kootenay towns into marbles and raced them down a hill to catch the ferry. I only let them go once so whatever happened, happened.\n\nCastlegar got there first and still missed the boat because of low cloud. If you've ever tried to fly out of here you know how that goes. Cranbrook ended up winning it.\n\nIt did remind me of phone lines a bit. Only so many people can get through at once, and the first one to call can still be the one who gives up. A website doesn't really have that problem.\n\nI'm doing another one next Thursday. Who are you cheering for?\n\nkootenaymade.ca\n\n#Kootenays #Castlegar #Cranbrook #MarbleRace #KootenayMade",
-    "status": "pending",
-    "hook": "pov"
+    "status": "published",
+    "hook": "pov",
+    "media_id": "17921055693487847",
+    "published_at": "2026-12-31T15:00:57.901Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "1177735244667425",
+    "fb_posted_at": "2026-12-31T15:01:04.716Z"
   },
   {
     "id": "kh-2026-12-31-say-when",
@@ -6734,7 +6739,10 @@
     "caption": "Something that would really help if your group is looking for volunteers is putting the day and time in there.\n\nI checked on Christmas Day and only about 1 in 4 of the jobs on Kootenay Helpers say when. I get it, sometimes it changes. But even \"Tuesdays 9 to 11\" or just the next date is great, because then somebody can look at their calendar and see that they're free.\n\nIt's free to post one and takes about 5 minutes. If your group is already up there you can claim the page and put it in your own words. kootenayhelpers.ca/for-organizations\n\n#kootenays #nonprofit #communitygroups #volunteersneeded #kootenayhelpers",
     "status": "pending",
     "hook": "labeled-advice",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "attempts": 1,
+    "error": "The requested resource does not exist",
+    "next_try": "2026-12-31T15:15:13.222Z"
   },
   {
     "id": "ld-2026-12-31-three-am",
