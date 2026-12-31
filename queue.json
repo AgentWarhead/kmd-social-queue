@@ -6737,12 +6737,14 @@
     "publish_at": "2026-12-31T15:00:00Z",
     "image": "media/kh-2026-12-31-say-when.jpg",
     "caption": "Something that would really help if your group is looking for volunteers is putting the day and time in there.\n\nI checked on Christmas Day and only about 1 in 4 of the jobs on Kootenay Helpers say when. I get it, sometimes it changes. But even \"Tuesdays 9 to 11\" or just the next date is great, because then somebody can look at their calendar and see that they're free.\n\nIt's free to post one and takes about 5 minutes. If your group is already up there you can claim the page and put it in your own words. kootenayhelpers.ca/for-organizations\n\n#kootenays #nonprofit #communitygroups #volunteersneeded #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "hook": "labeled-advice",
     "fb_skipped": "scheduled natively on the Kootenay Helpers page",
     "attempts": 1,
-    "error": "The requested resource does not exist",
-    "next_try": "2026-12-31T15:15:13.222Z"
+    "adopted": "already live on the account; an earlier run's record was lost",
+    "media_id": "18671098234028352",
+    "published_at": "2026-12-31T15:18:07.347Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "ld-2026-12-31-three-am",
