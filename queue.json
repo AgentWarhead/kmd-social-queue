@@ -6796,8 +6796,13 @@
     "publish_at": "2027-01-01T15:00:00Z",
     "image": "images/kmd-2027-01-01-race-one-standings.jpg",
     "caption": "Here's where everybody's at after the first race. Cranbrook is on top and I'm sure we're all going to hear about it.\n\nKaslo's second and Fernie's third, then it goes Nelson, Creston, Trail, Castlegar and Rossland.\n\nI live in Castlegar so 7th hurts a bit, but I'm not touching the results. The points carry over all season and I'm doing a race every Thursday, so there's lots of time to catch up.\n\nWhen I'm not racing marbles I build websites. kootenaymade.ca\n\n#Kootenays #KootenayTownLeague #Cranbrook #Rossland #KootenayMade",
-    "status": "pending",
-    "hook": "pov"
+    "status": "published",
+    "hook": "pov",
+    "media_id": "18123085607094752",
+    "published_at": "2027-01-01T15:02:48.272Z",
+    "verified_account": "kootenaymadedigital",
+    "fb_post_id": "122140029650844963",
+    "fb_posted_at": "2027-01-01T15:02:54.062Z"
   },
   {
     "id": "kh-2027-01-01-a-match",
@@ -6806,9 +6811,12 @@
     "video": "media/kh-2027-01-01-a-match.mp4",
     "cover": "media/kh-2027-01-01-a-match-cover.jpg",
     "caption": "He likes driving, he hates committees, and he's free Mondays. It took a bit but there was something for him.\n\nI think a lot of people figure volunteering means sitting in meetings, and some of it does, but there's lots on there that doesn't. Have a look at what's in your town and see if anything sounds like you. kootenayhelpers.ca\n\nWhat would yours say? One thing you like, one thing you hate, and when you're free.\n\n#kootenays #volunteering #newyear #kootenaylife #kootenayhelpers",
-    "status": "pending",
+    "status": "published",
     "hook": "pov",
-    "fb_skipped": "scheduled natively on the Kootenay Helpers page"
+    "fb_skipped": "scheduled natively on the Kootenay Helpers page",
+    "media_id": "18127465988080402",
+    "published_at": "2027-01-01T15:04:01.296Z",
+    "verified_account": "kootenayhelpers"
   },
   {
     "id": "ld-2027-01-01-group-photo",
