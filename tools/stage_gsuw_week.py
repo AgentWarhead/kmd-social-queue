@@ -9,21 +9,22 @@ import io, json, os, re, shutil, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GSUW = r"C:\Users\bfauc\Desktop\Kootenay Made Digital\KMD Clients\GSUW"
 SOC = os.path.join(GSUW, "social")
-YEAR = 2026
 IG_TIME = "15:30"   # Instagram: the cron lands posts about 1.6 h late, so this reads as late morning Pacific
 FB_TIME = "17:00"   # Facebook schedules natively on the minute: 10 am Pacific
 STORY_TIME = "18:00"  # stories after the day's post; the per-brand 45 minute floor keeps them apart anyway
 STORIES = os.path.join(SOC, "2026-10-Brett-only", "stories")
 
-week = int(sys.argv[sys.argv.index("--week") + 1])
+week = sys.argv[sys.argv.index("--week") + 1]
+week = int(week) if week.isdigit() else week   # "--week workshops" stages the two extra posts for January 2027
 month = sys.argv[sys.argv.index("--month") + 1] if "--month" in sys.argv else "2026-10"  # --month 2026-11 reads November
-builder = {"2026-10": "build-review.py", "2026-11": "build-review-nov.py", "2026-12": "build-review-dec.py"}[month]
+builder = {"2026-10": "build-review.py", "2026-11": "build-review-nov.py", "2026-12": "build-review-dec.py", "2027-01": "build-review-jan.py"}[month]
+YEAR = int(month[:4])
 src = io.open(os.path.join(SOC, builder), encoding="utf-8").read()
 ns = {"__file__": os.path.join(SOC, builder), "__name__": "br"}
 exec(compile(src[:src.index("def assemble(")], builder, "exec"), ns)
 parse, MEDIA, FULL, IMG = ns["parse"], ns["MEDIA"], ns["FULL"], ns["IMG"]
 REELS = os.path.join(SOC, month + "-Brett-only", "reels")
-MONTHS = {"Oct": 10, "Nov": 11, "Dec": 12}
+MONTHS = {"Jan": 1, "Feb": 2, "Oct": 10, "Nov": 11, "Dec": 12}
 
 entries, plan = [], []
 os.makedirs(os.path.join(ROOT, "media"), exist_ok=True)
